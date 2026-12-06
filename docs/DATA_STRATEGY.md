@@ -67,7 +67,7 @@ Every screen can show the base value next to the effective one, and analytics co
 ## 5. Update procedure (no app rebuild needed)
 
 ```bash
-cd coc-tracker/data-pipeline
+cd data-pipeline
 python3 build_data.py --fingerprint <new sha>   # or --fingerprint-from-npm
 python3 verify_wiki.py                          # cross-check, writes verification.json + docs/DATA_REPORT.md
 python3 -m unittest discover tests

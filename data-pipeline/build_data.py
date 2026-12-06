@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build coc-tracker/public/data/game-data.json from the official Clash of Clans game files.
+"""Build public/data/game-data.json from the official Clash of Clans game files.
 
 Usage:
     python3 build_data.py --fingerprint <sha>      # a specific game data version

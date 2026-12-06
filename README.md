@@ -31,8 +31,7 @@ are exact; up to 1 day they round down to 10 minutes; longer times round down to
 ## Development
 
 ```bash
-cd coc-tracker
-npm install
+npm install          # Node 22; the data pipeline needs Python 3.12+
 npm run dev          # http://localhost:5173
 npm test             # engine tests (Vitest)
 npm run data:test    # data pipeline tests (Python unittest)
@@ -47,7 +46,6 @@ Game data is loaded at runtime from `public/data/`, so a data update needs no co
 After a game update:
 
 ```bash
-cd coc-tracker
 python3 data-pipeline/build_data.py --fingerprint-from-npm   # or --fingerprint <sha>
 python3 data-pipeline/verify_wiki.py                         # cross-check against the wiki
 npm run data:test && npm test
@@ -59,7 +57,7 @@ npm run data:test && npm test
 
 ## Deployment
 
-`.github/workflows/coc-tracker-pages.yml` runs both test suites and the build on every change under `coc-tracker/`.
+`.github/workflows/pages.yml` runs both test suites and the build on every push and pull request.
 On `main` it deploys `dist/` to GitHub Pages. To enable it once, set **Settings → Pages → Source** to
 "GitHub Actions". The app uses relative URLs, so it works from any sub-path.
 
