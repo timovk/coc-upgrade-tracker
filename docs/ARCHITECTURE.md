@@ -72,25 +72,28 @@ coc-tracker/
 │   ├── app.tsx                # layout, routing, bottom nav / sidebar
 │   ├── data/                  # types.ts, loader.ts, gameIndex.ts
 │   ├── engine/                # pure calculation code + *.test.ts
-│   │   ├── levels.ts          # max level per TH, remaining-level iteration
-│   │   ├── modifiers.ts       # Gold Pass, events, helpers (never mutates base data)
-│   │   ├── progress.ts        # completion, remaining cost and time per item/category
-│   │   ├── scheduler.ts       # builder / lab / pet-house parallel scheduling
-│   │   ├── queue.ts           # user upgrade queue → dated plan
+│   │   ├── amounts.ts         # resource amounts, incl. the Gold-or-Elixir wall cost
+│   │   ├── village.ts         # instance slots, merges, wall caps, requirement checks
+│   │   ├── modifiers.ts       # Gold Pass (game rounding), events, custom reductions, helpers
+│   │   ├── progress.ts        # completion, remaining cost and time per item/group/category, next TH
+│   │   ├── scheduler.ts       # builder / lab / pet-house scheduling, the dated queue plan, forecasts
 │   │   ├── ore.ts             # equipment and Ore totals
-│   │   └── planner.ts         # income, affordability, bottlenecks, suggestions
-│   ├── state/                 # store.ts (autosave), schema.ts, migrations.ts, io.ts
-│   └── ui/                    # components/ and screens/
+│   │   ├── planner.ts         # next upgrades, ranking, most expensive steps, bottlenecks
+│   │   └── format.ts          # number, duration and date formatting
+│   ├── state/                 # schema.ts, migrations.ts, actions.ts (pure transitions), io.ts
+│   ├── test/fixtures.ts       # real game data + synthetic items for tests
+│   └── ui/                    # store.ts (autosave), router.ts, components/ and screens/
 └── docs/                      # this folder
 ```
 
 ## Key runtime behaviours
 
 * **Autosave.** Every change is written to `localStorage` after 400 ms of inactivity, and immediately on `visibilitychange` and `pagehide`. iOS kills background tabs without warning, which is why the page-hide save matters.
-* **Backups.** Settings has *Export JSON* (downloads a file), *Import JSON* (validated and migrated), and an automatic rolling snapshot of the last 3 saves kept under separate keys.
+* **Backups.** Settings has *Export JSON* (downloads a file), *Import JSON* (validated and migrated), and the 3 newest snapshots under a separate key: one a day, plus one before every import, restore and reset.
 * **Schema migrations.** User state carries `schema: n`, and `state/migrations.ts` upgrades older saves step by step.
 * **Data/state mismatch.** If a saved item no longer exists in a newer data file, it is kept but flagged. If a saved level is above the new maximum, the app warns instead of truncating it silently.
-* **Offline.** The service worker pre-caches the shell. It serves `game-data.json` stale-while-revalidate, so the app opens offline and picks up new data on the next online visit.
+* **Offline.** The service worker pre-caches the shell and the data files. The page and `game-data.json` are fetched network-first (the cached copy is used only offline), so a data update shows up on the next online visit; hashed build assets are cache-first.
+* **Running upgrades.** An upgrade marked as running completes by itself when its timer passes, as in the game; a matching queue entry is marked done.
 
 ## Deployment
 

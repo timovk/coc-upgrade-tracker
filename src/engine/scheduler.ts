@@ -147,6 +147,8 @@ export interface ScheduledEntry {
 
 export interface QueueSchedule {
   entries: ScheduledEntry[];
+  /** Upgrades already running, with the builder they occupy. */
+  running: { ongoingId: string; worker: Worker; builder: number | null; end: number }[];
   /** Seconds from now when the last planned entry finishes (0 for an empty queue). */
   finish: number;
   paused: boolean;
@@ -188,9 +190,11 @@ export function scheduleQueue(index: GameIndex, state: UserState, now: Date, rea
   const nowMs = now.getTime();
 
   // Ongoing upgrades occupy workers and block their instance until they finish.
+  const running: QueueSchedule['running'] = [];
   for (const og of state.ongoing) {
     const left = Math.max(0, (new Date(og.finishesAt).getTime() - nowMs) / 1000);
     chainEnd.set(`${og.itemId}#${og.instance}`, left);
+    let builder: number | null = null;
     if (og.worker === 'laboratory') labFree = Math.max(labFree, left);
     else if (og.worker === 'petHouse') petFree = Math.max(petFree, left);
     else if (og.worker === 'builder') {
@@ -199,8 +203,9 @@ export function scheduleQueue(index: GameIndex, state: UserState, now: Date, rea
         if (builderFree[i] === Infinity) continue;
         if (best < 0 || builderFree[i] < builderFree[best]) best = i;
       }
-      if (best >= 0) builderFree[best] = Math.max(builderFree[best], left);
+      if (best >= 0) { builderFree[best] = Math.max(builderFree[best], left); builder = best; }
     }
+    running.push({ ongoingId: og.id, worker: og.worker, builder, end: left });
   }
 
   let startOffset = 0;
@@ -259,7 +264,7 @@ export function scheduleQueue(index: GameIndex, state: UserState, now: Date, rea
     finish = Math.max(finish, end);
     entries.push({ ...base, start, end, builder, waitedFor });
   }
-  return { entries, finish, paused, startOffset, totalCost, realistic };
+  return { entries, running, finish, paused, startOffset, totalCost, realistic };
 }
 
 const SIMPLE_KEYS = ['darkElixir', 'shinyOre', 'glowyOre', 'starryOre'] as const;

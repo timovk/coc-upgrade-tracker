@@ -4,12 +4,12 @@
 * Evaluated data sources and decoded the game file formats and per-file conventions.
 * Confirmed TH19 (released 16 Nov 2026) and the current game version 19.32.5 against the wiki.
 
-## Phase 1: Data foundation
+## Phase 1: Data foundation ✅
 * `build_data.py`: fetch, decode, normalise, validate, then write `game-data.json` with provenance.
 * `verify_wiki.py`: cross-check every level against the wiki, then write `verification.json` and `DATA_REPORT.md`.
 * Pipeline unit tests (decoding, level conventions, carry-forward counts, release detection).
 
-## Phase 2: MVP
+## Phase 2: MVP ✅
 * Calculation engine with Vitest coverage: remaining costs and times, modifiers with the game's rounding,
   merges, wall caps, multi-builder and lab scheduling, Ore totals, completion percentages.
 * Persistence: autosave, snapshots, JSON export/import, schema migration.
@@ -18,7 +18,7 @@
 * PWA: manifest, offline service worker.
 * GitHub Pages workflow.
 
-## Phase 3: Analytics and planning
+## Phase 3: Analytics and planning ✅
 * Analytics: per-category completion charts, resource breakdowns, builder, lab and hero time, scenario comparison
   (no boosts / Gold Pass / my configuration), and the theoretical vs realistic (income-limited) completion date.
 * Resource planner: daily income, days to afford the next and all upgrades, shortages, most expensive

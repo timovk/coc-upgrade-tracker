@@ -102,7 +102,9 @@ interface UserState {
   queue: { id; itemId; instance: number; fromLevel: number; toLevel: number;
            worker: Worker; status: 'planned' | 'done'; plannedStart: string | null }[];
   planningPaused: boolean;
+  pausedUntil: string | null;           // planned entries start after this date while paused
   goals: { maxAllEquipment: boolean; includeUnownedEquipment: boolean };
+  unknownItems: string[];               // item ids from an import that the current data does not know (kept)
 }
 ```
 
