@@ -1,0 +1,1292 @@
+{
+ "checkedAt": "2026-12-06T22:50:22+00:00",
+ "wikiApi": "https://clashofclans.fandom.com/api.php",
+ "gameVersion": "19.32.5",
+ "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+ "items": {
+  "building:air-defense": {
+   "status": "verified",
+   "page": "Air Defense/Home Village",
+   "levelsCompared": 17,
+   "mismatches": []
+  },
+  "building:air-sweeper": {
+   "status": "verified",
+   "page": "Air Sweeper",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "building:archer-tower": {
+   "status": "verified",
+   "page": "Archer Tower/Home Village",
+   "levelsCompared": 21,
+   "mismatches": []
+  },
+  "building:army-camp": {
+   "status": "verified",
+   "page": "Army Camp/Home Village",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "building:barracks": {
+   "status": "verified",
+   "page": "Barracks",
+   "levelsCompared": 19,
+   "mismatches": []
+  },
+  "building:blacksmith": {
+   "status": "verified",
+   "page": "Blacksmith",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "building:bomb-tower": {
+   "status": "verified",
+   "page": "Bomb Tower/Home Village",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "building:builders-hut": {
+   "status": "verified",
+   "page": "Builder's Hut",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "building:cannon": {
+   "status": "explained",
+   "page": "Cannon/Home Village",
+   "levelsCompared": 21,
+   "mismatches": [
+    {
+     "level": 2,
+     "field": "th",
+     "game": 2,
+     "wiki": 1,
+     "explanation": "Game files from Dec 2025 and Dec 2026 both say TH2. The wiki entry is a long-standing error."
+    }
+   ]
+  },
+  "building:clan-castle": {
+   "status": "verified",
+   "page": "Clan Castle",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "building:dark-barracks": {
+   "status": "verified",
+   "page": "Dark Barracks",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "building:dark-elixir-drill": {
+   "status": "verified",
+   "page": "Dark Elixir Drill",
+   "levelsCompared": 12,
+   "mismatches": []
+  },
+  "building:dark-elixir-storage": {
+   "status": "verified",
+   "page": "Dark Elixir Storage",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "building:dark-spell-factory": {
+   "status": "verified",
+   "page": "Dark Spell Factory",
+   "levelsCompared": 8,
+   "mismatches": []
+  },
+  "building:eagle-artillery": {
+   "status": "verified",
+   "page": "Eagle Artillery",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "building:elixir-collector": {
+   "status": "explained",
+   "page": "Elixir Collector/Home Village",
+   "levelsCompared": 18,
+   "mismatches": [
+    {
+     "level": 2,
+     "field": "th",
+     "game": 2,
+     "wiki": 1,
+     "explanation": "Game files from Dec 2025 and Dec 2026 both say TH2. The wiki entry is a long-standing error."
+    }
+   ]
+  },
+  "building:elixir-storage": {
+   "status": "verified",
+   "page": "Elixir Storage/Home Village",
+   "levelsCompared": 20,
+   "mismatches": []
+  },
+  "building:firecracker-tower": {
+   "status": "verified",
+   "page": "Firecracker Tower",
+   "levelsCompared": 2,
+   "mismatches": []
+  },
+  "building:firespitter": {
+   "status": "verified",
+   "page": "Firespitter",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "building:gold-mine": {
+   "status": "explained",
+   "page": "Gold Mine/Home Village",
+   "levelsCompared": 18,
+   "mismatches": [
+    {
+     "level": 2,
+     "field": "th",
+     "game": 2,
+     "wiki": 1,
+     "explanation": "Game files from Dec 2025 and Dec 2026 both say TH2. The wiki entry is a long-standing error."
+    }
+   ]
+  },
+  "building:gold-storage": {
+   "status": "verified",
+   "page": "Gold Storage/Home Village",
+   "levelsCompared": 20,
+   "mismatches": []
+  },
+  "building:guardian-shrine": {
+   "status": "verified",
+   "page": "Guardian Shrine",
+   "levelsCompared": 1,
+   "mismatches": []
+  },
+  "building:helper-hut": {
+   "status": "verified",
+   "page": "Helper Hut",
+   "levelsCompared": 1,
+   "mismatches": []
+  },
+  "building:hero-hall": {
+   "status": "verified",
+   "page": "Hero Hall",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "building:hidden-tesla": {
+   "status": "verified",
+   "page": "Hidden Tesla/Home Village",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "building:inferno-tower": {
+   "status": "explained",
+   "page": "Inferno Tower/Home Village",
+   "levelsCompared": 12,
+   "mismatches": [
+    {
+     "level": 5,
+     "field": "cost",
+     "game": 4000000,
+     "wiki": 4200000,
+     "explanation": "Game files from Dec 2025 and Dec 2026 both say 4,000,000. The wiki entry is a long-standing error."
+    }
+   ]
+  },
+  "building:laboratory": {
+   "status": "verified",
+   "page": "Laboratory",
+   "levelsCompared": 17,
+   "mismatches": []
+  },
+  "building:monolith": {
+   "status": "verified",
+   "page": "Monolith",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "building:mortar": {
+   "status": "verified",
+   "page": "Mortar",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "building:multi-archer-tower": {
+   "status": "verified",
+   "page": "Multi-Archer Tower",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "building:multi-gear-tower": {
+   "status": "verified",
+   "page": "Multi-Gear Tower",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "building:pet-house": {
+   "status": "verified",
+   "page": "Pet House",
+   "levelsCompared": 12,
+   "mismatches": []
+  },
+  "building:revenge-tower": {
+   "status": "explained",
+   "page": "Revenge Tower",
+   "levelsCompared": 2,
+   "mismatches": [
+    {
+     "level": 2,
+     "field": "time",
+     "game": 950400,
+     "wiki": 1209600,
+     "explanation": "Reduced from 14d to 11d in the TH19 rebalance (16 Nov 2026). The wiki still shows the old time."
+    }
+   ]
+  },
+  "building:ricochet-cannon": {
+   "status": "verified",
+   "page": "Ricochet Cannon",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "building:scattershot": {
+   "status": "verified",
+   "page": "Scattershot",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "building:spell-factory": {
+   "status": "verified",
+   "page": "Spell Factory",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "building:spell-tower": {
+   "status": "verified",
+   "page": "Spell Tower",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "building:spiky-tower": {
+   "status": "verified",
+   "page": "Spiky Tower",
+   "levelsCompared": 2,
+   "mismatches": []
+  },
+  "building:squad-barracks": {
+   "status": "verified",
+   "page": "Squad Barracks",
+   "levelsCompared": 12,
+   "mismatches": []
+  },
+  "building:super-wizard-tower": {
+   "status": "verified",
+   "page": "Super Wizard Tower/Home Village",
+   "levelsCompared": 2,
+   "mismatches": []
+  },
+  "building:town-hall": {
+   "status": "verified",
+   "page": "Town Hall",
+   "levelsCompared": 19,
+   "mismatches": []
+  },
+  "building:wizard-tower": {
+   "status": "verified",
+   "page": "Wizard Tower",
+   "levelsCompared": 17,
+   "mismatches": []
+  },
+  "building:workshop": {
+   "status": "verified",
+   "page": "Workshop",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "building:x-bow": {
+   "status": "verified",
+   "page": "X-Bow/Home Village",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "equipment:action-figure": {
+   "status": "verified",
+   "page": "Action Figure",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:archer-puppet": {
+   "status": "verified",
+   "page": "Archer Puppet",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:barbarian-puppet": {
+   "status": "verified",
+   "page": "Barbarian Puppet",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:blizzard-axe": {
+   "status": "unchecked",
+   "levelsCompared": 0,
+   "reason": "The wiki page 'Blizzard Axe' has no level table yet."
+  },
+  "equipment:dark-crown": {
+   "status": "verified",
+   "page": "Dark Crown",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:dark-orb": {
+   "status": "verified",
+   "page": "Dark Orb",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:earthquake-boots": {
+   "status": "verified",
+   "page": "Earthquake Boots",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:electro-boots": {
+   "status": "verified",
+   "page": "Electro Boots",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:electro-fangs": {
+   "status": "verified",
+   "page": "Electro Fangs",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:eternal-tome": {
+   "status": "verified",
+   "page": "Eternal Tome",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:fire-heart": {
+   "status": "verified",
+   "page": "Fire Heart",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:fireball": {
+   "status": "verified",
+   "page": "Fireball",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:flame-blower": {
+   "status": "verified",
+   "page": "Flame Blower",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:frost-flake": {
+   "status": "verified",
+   "page": "Frost Flake",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:frozen-arrow": {
+   "status": "verified",
+   "page": "Frozen Arrow",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:giant-arrow": {
+   "status": "verified",
+   "page": "Giant Arrow",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:giant-gauntlet": {
+   "status": "verified",
+   "page": "Giant Gauntlet",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:haste-vial": {
+   "status": "verified",
+   "page": "Haste Vial",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:healer-puppet": {
+   "status": "verified",
+   "page": "Healer Puppet",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:healing-tome": {
+   "status": "verified",
+   "page": "Healing Tome",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:henchmen-puppet": {
+   "status": "verified",
+   "page": "Henchmen Puppet",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:heroic-torch": {
+   "status": "verified",
+   "page": "Heroic Torch",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:hog-rider-puppet": {
+   "status": "verified",
+   "page": "Hog Rider Puppet",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:invisibility-vial": {
+   "status": "verified",
+   "page": "Invisibility Vial",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:lavaloon-puppet": {
+   "status": "verified",
+   "page": "Lavaloon Puppet",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:life-gem": {
+   "status": "verified",
+   "page": "Life Gem",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:magic-mirror": {
+   "status": "verified",
+   "page": "Magic Mirror",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:metal-pants": {
+   "status": "verified",
+   "page": "Metal Pants",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:meteor-staff": {
+   "status": "verified",
+   "page": "Meteor Staff",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:monolith-arrow": {
+   "status": "verified",
+   "page": "Monolith Arrow",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:noble-iron": {
+   "status": "verified",
+   "page": "Noble Iron",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:portal-pendant": {
+   "status": "verified",
+   "page": "Portal Pendant",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:rage-gem": {
+   "status": "verified",
+   "page": "Rage Gem",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:rage-vial": {
+   "status": "verified",
+   "page": "Rage Vial",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:revenge-deck": {
+   "status": "verified",
+   "page": "Revenge Deck",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:rocket-backpack": {
+   "status": "verified",
+   "page": "Rocket Backpack",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:rocket-spear": {
+   "status": "verified",
+   "page": "Rocket Spear",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:royal-gem": {
+   "status": "verified",
+   "page": "Royal Gem",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:seeking-shield": {
+   "status": "verified",
+   "page": "Seeking Shield",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "equipment:shield-brooch": {
+   "status": "unchecked",
+   "levelsCompared": 0,
+   "reason": "The wiki has no page for this item yet."
+  },
+  "equipment:snake-bracelet": {
+   "status": "verified",
+   "page": "Snake Bracelet",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:spiky-ball": {
+   "status": "verified",
+   "page": "Spiky Ball",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:stick-horse": {
+   "status": "verified",
+   "page": "Stick Horse",
+   "levelsCompared": 27,
+   "mismatches": []
+  },
+  "equipment:stun-blaster": {
+   "status": "explained",
+   "page": "Stun Blaster",
+   "levelsCompared": 18,
+   "mismatches": [
+    {
+     "level": 6,
+     "field": "shinyOre",
+     "game": 840,
+     "wiki": 940,
+     "explanation": "clashofclans.js reads 840 from the same files, and every common item costs 840 at this level. The wiki's 940 is a typo."
+    }
+   ]
+  },
+  "equipment:vampstache": {
+   "status": "verified",
+   "page": "Vampstache",
+   "levelsCompared": 18,
+   "mismatches": []
+  },
+  "gearUp:archer-tower": {
+   "status": "verified",
+   "page": "Archer Tower/Home Village",
+   "levelsCompared": 1,
+   "mismatches": []
+  },
+  "gearUp:cannon": {
+   "status": "verified",
+   "page": "Cannon/Home Village",
+   "levelsCompared": 1,
+   "mismatches": []
+  },
+  "gearUp:mortar": {
+   "status": "verified",
+   "page": "Mortar",
+   "levelsCompared": 1,
+   "mismatches": []
+  },
+  "guardian:logger": {
+   "status": "verified",
+   "page": "Logger",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "guardian:longshot": {
+   "status": "verified",
+   "page": "Longshot",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "guardian:smasher": {
+   "status": "verified",
+   "page": "Smasher",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "hero:archer-queen": {
+   "status": "verified",
+   "page": "Archer Queen",
+   "levelsCompared": 115,
+   "mismatches": []
+  },
+  "hero:barbarian-king": {
+   "status": "explained",
+   "page": "Barbarian King",
+   "levelsCompared": 115,
+   "mismatches": [
+    {
+     "level": 83,
+     "field": "cost",
+     "game": 190000,
+     "wiki": 195000,
+     "explanation": "Reduced in the TH19 rebalance (210k in Dec 2025, then 195k, now 190k). clashofclans.js agrees with the game value."
+    },
+    {
+     "level": 84,
+     "field": "cost",
+     "game": 195000,
+     "wiki": 205000,
+     "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."
+    },
+    {
+     "level": 85,
+     "field": "cost",
+     "game": 200000,
+     "wiki": 215000,
+     "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."
+    },
+    {
+     "level": 86,
+     "field": "cost",
+     "game": 215000,
+     "wiki": 220000,
+     "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."
+    },
+    {
+     "level": 87,
+     "field": "cost",
+     "game": 225000,
+     "wiki": 230000,
+     "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."
+    },
+    {
+     "level": 88,
+     "field": "cost",
+     "game": 235000,
+     "wiki": 240000,
+     "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."
+    },
+    {
+     "level": 89,
+     "field": "cost",
+     "game": 245000,
+     "wiki": 250000,
+     "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."
+    }
+   ]
+  },
+  "hero:dragon-duke": {
+   "status": "verified",
+   "page": "Dragon Duke",
+   "levelsCompared": 30,
+   "mismatches": []
+  },
+  "hero:grand-warden": {
+   "status": "verified",
+   "page": "Grand Warden",
+   "levelsCompared": 90,
+   "mismatches": []
+  },
+  "hero:minion-prince": {
+   "status": "verified",
+   "page": "Minion Prince",
+   "levelsCompared": 100,
+   "mismatches": []
+  },
+  "hero:royal-champion": {
+   "status": "verified",
+   "page": "Royal Champion",
+   "levelsCompared": 60,
+   "mismatches": []
+  },
+  "pet:angry-jelly": {
+   "status": "verified",
+   "page": "Angry Jelly",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:diggy": {
+   "status": "verified",
+   "page": "Diggy",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:electro-owl": {
+   "status": "verified",
+   "page": "Electro Owl",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:frosty": {
+   "status": "verified",
+   "page": "Frosty",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:greedy-raven": {
+   "status": "verified",
+   "page": "Greedy Raven",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "pet:lassi": {
+   "status": "verified",
+   "page": "L.A.S.S.I",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:mighty-yak": {
+   "status": "verified",
+   "page": "Mighty Yak",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:phoenix": {
+   "status": "verified",
+   "page": "Phoenix",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "pet:poison-lizard": {
+   "status": "verified",
+   "page": "Poison Lizard",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "pet:sneezy": {
+   "status": "verified",
+   "page": "Sneezy",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "pet:spirit-fox": {
+   "status": "verified",
+   "page": "Spirit Fox",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "pet:unicorn": {
+   "status": "verified",
+   "page": "Unicorn",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "siege:battle-blimp": {
+   "status": "verified",
+   "page": "Battle Blimp",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "siege:battle-drill": {
+   "status": "verified",
+   "page": "Battle Drill",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "siege:flame-flinger": {
+   "status": "verified",
+   "page": "Flame Flinger",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "siege:log-launcher": {
+   "status": "verified",
+   "page": "Log Launcher",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "siege:siege-barracks": {
+   "status": "verified",
+   "page": "Siege Barracks",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "siege:sky-wagon": {
+   "status": "verified",
+   "page": "Sky Wagon",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "siege:stone-slammer": {
+   "status": "verified",
+   "page": "Stone Slammer",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "siege:troop-launcher": {
+   "status": "verified",
+   "page": "Troop Launcher",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "siege:wall-wrecker": {
+   "status": "verified",
+   "page": "Wall Wrecker",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "spell:angry-spell": {
+   "status": "verified",
+   "page": "Angry Spell",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "spell:bat-spell": {
+   "status": "verified",
+   "page": "Bat Spell",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "spell:clone-spell": {
+   "status": "verified",
+   "page": "Clone Spell",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "spell:earthquake-spell": {
+   "status": "verified",
+   "page": "Earthquake Spell",
+   "levelsCompared": 8,
+   "mismatches": []
+  },
+  "spell:freeze-spell": {
+   "status": "verified",
+   "page": "Freeze Spell",
+   "levelsCompared": 8,
+   "mismatches": []
+  },
+  "spell:haste-spell": {
+   "status": "verified",
+   "page": "Haste Spell",
+   "levelsCompared": 8,
+   "mismatches": []
+  },
+  "spell:healing-spell": {
+   "status": "verified",
+   "page": "Healing Spell/Home Village",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "spell:heroic-spell": {
+   "status": "verified",
+   "page": "Heroic Spell",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "spell:ice-block-spell": {
+   "status": "verified",
+   "page": "Ice Block Spell",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "spell:invisibility-spell": {
+   "status": "verified",
+   "page": "Invisibility Spell",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "spell:jump-spell": {
+   "status": "verified",
+   "page": "Jump Spell/Home Village",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "spell:lightning-spell": {
+   "status": "verified",
+   "page": "Lightning Spell/Home Village",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "spell:overgrowth-spell": {
+   "status": "verified",
+   "page": "Overgrowth Spell",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "spell:poison-spell": {
+   "status": "verified",
+   "page": "Poison Spell",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "spell:rage-spell": {
+   "status": "verified",
+   "page": "Rage Spell/Home Village",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "spell:recall-spell": {
+   "status": "verified",
+   "page": "Recall Spell",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "spell:revive-spell": {
+   "status": "verified",
+   "page": "Revive Spell",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "spell:skeleton-spell": {
+   "status": "verified",
+   "page": "Skeleton Spell",
+   "levelsCompared": 8,
+   "mismatches": []
+  },
+  "spell:totem-spell": {
+   "status": "verified",
+   "page": "Totem Spell",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "squad:baby-dragon-squad": {
+   "status": "verified",
+   "page": "Baby Dragon Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:balloon-squad": {
+   "status": "verified",
+   "page": "Balloon Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:barch-squad": {
+   "status": "verified",
+   "page": "Barch Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:dragons-squad": {
+   "status": "verified",
+   "page": "Dragons Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:giant-wizard-squad": {
+   "status": "verified",
+   "page": "Giant Wizard Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:golem-witch-squad": {
+   "status": "verified",
+   "page": "Golem Witch Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:healer-squad": {
+   "status": "verified",
+   "page": "Healer Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:hog-rider-squad": {
+   "status": "verified",
+   "page": "Hog Rider Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:miner-squad": {
+   "status": "verified",
+   "page": "Miner Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:minion-squad": {
+   "status": "verified",
+   "page": "Minion Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:pekka-titan-squad": {
+   "status": "verified",
+   "page": "P.E.K.K.A Titan Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "squad:wall-breaker-squad": {
+   "status": "verified",
+   "page": "Wall Breaker Squad",
+   "levelsCompared": 3,
+   "mismatches": []
+  },
+  "trap:air-bomb": {
+   "status": "verified",
+   "page": "Air Bomb",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "trap:bomb": {
+   "status": "explained",
+   "page": "Bomb",
+   "levelsCompared": 14,
+   "mismatches": [
+    {
+     "level": 4,
+     "field": "time",
+     "game": 1800,
+     "wiki": 2400,
+     "explanation": "Game files from Dec 2025 and Dec 2026 both say 30 min. The wiki entry is a long-standing error."
+    }
+   ]
+  },
+  "trap:giant-bomb": {
+   "status": "verified",
+   "page": "Giant Bomb",
+   "levelsCompared": 12,
+   "mismatches": []
+  },
+  "trap:giga-bomb": {
+   "status": "verified",
+   "page": "Giga Bomb",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "trap:seeking-air-mine": {
+   "status": "explained",
+   "page": "Seeking Air Mine",
+   "levelsCompared": 8,
+   "mismatches": [
+    {
+     "level": 3,
+     "field": "time",
+     "game": 43200,
+     "wiki": 86400,
+     "explanation": "Reduced from 1d to 12h in the TH19 rebalance. The wiki still shows the old time."
+    }
+   ]
+  },
+  "trap:skeleton-trap": {
+   "status": "verified",
+   "page": "Skeleton Trap",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "trap:spring-trap": {
+   "status": "verified",
+   "page": "Spring Trap/Home Village",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "trap:tornado-trap": {
+   "status": "explained",
+   "page": "Tornado Trap",
+   "levelsCompared": 3,
+   "mismatches": [
+    {
+     "level": 1,
+     "field": "cost",
+     "game": 1000000,
+     "wiki": 1800000,
+     "explanation": "Game files from Dec 2025 and Dec 2026 both say 1,000,000. The wiki entry is a long-standing error."
+    }
+   ]
+  },
+  "troop:apprentice-warden": {
+   "status": "verified",
+   "page": "Apprentice Warden",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "troop:archer": {
+   "status": "verified",
+   "page": "Archer",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "troop:baby-dragon": {
+   "status": "verified",
+   "page": "Baby Dragon/Home Village",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "troop:balloon": {
+   "status": "verified",
+   "page": "Balloon",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "troop:barbarian": {
+   "status": "verified",
+   "page": "Barbarian/Home Village",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "troop:bowler": {
+   "status": "verified",
+   "page": "Bowler",
+   "levelsCompared": 11,
+   "mismatches": []
+  },
+  "troop:dragon": {
+   "status": "verified",
+   "page": "Dragon",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "troop:dragon-rider": {
+   "status": "verified",
+   "page": "Dragon Rider",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "troop:druid": {
+   "status": "verified",
+   "page": "Druid",
+   "levelsCompared": 7,
+   "mismatches": []
+  },
+  "troop:electro-dragon": {
+   "status": "verified",
+   "page": "Electro Dragon",
+   "levelsCompared": 10,
+   "mismatches": []
+  },
+  "troop:electro-titan": {
+   "status": "verified",
+   "page": "Electro Titan",
+   "levelsCompared": 6,
+   "mismatches": []
+  },
+  "troop:furnace": {
+   "status": "verified",
+   "page": "Furnace",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "troop:giant": {
+   "status": "verified",
+   "page": "Giant",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "troop:goblin": {
+   "status": "verified",
+   "page": "Goblin",
+   "levelsCompared": 11,
+   "mismatches": []
+  },
+  "troop:golem": {
+   "status": "verified",
+   "page": "Golem",
+   "levelsCompared": 16,
+   "mismatches": []
+  },
+  "troop:headhunter": {
+   "status": "verified",
+   "page": "Headhunter",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "troop:healer": {
+   "status": "verified",
+   "page": "Healer",
+   "levelsCompared": 12,
+   "mismatches": []
+  },
+  "troop:hog-rider": {
+   "status": "verified",
+   "page": "Hog Rider",
+   "levelsCompared": 16,
+   "mismatches": []
+  },
+  "troop:ice-golem": {
+   "status": "verified",
+   "page": "Ice Golem",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "troop:lava-hound": {
+   "status": "verified",
+   "page": "Lava Hound",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "troop:meteor-golem": {
+   "status": "verified",
+   "page": "Meteor Golem",
+   "levelsCompared": 4,
+   "mismatches": []
+  },
+  "troop:miner": {
+   "status": "verified",
+   "page": "Miner",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "troop:minion": {
+   "status": "verified",
+   "page": "Minion",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "troop:pekka": {
+   "status": "verified",
+   "page": "P.E.K.K.A",
+   "levelsCompared": 14,
+   "mismatches": []
+  },
+  "troop:root-rider": {
+   "status": "verified",
+   "page": "Root Rider",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "troop:ruin-witch": {
+   "status": "verified",
+   "page": "Ruin Witch",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "troop:thrower": {
+   "status": "verified",
+   "page": "Thrower",
+   "levelsCompared": 5,
+   "mismatches": []
+  },
+  "troop:valkyrie": {
+   "status": "verified",
+   "page": "Valkyrie",
+   "levelsCompared": 13,
+   "mismatches": []
+  },
+  "troop:wall-breaker": {
+   "status": "verified",
+   "page": "Wall Breaker",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "troop:witch": {
+   "status": "verified",
+   "page": "Witch",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "troop:wizard": {
+   "status": "verified",
+   "page": "Wizard",
+   "levelsCompared": 15,
+   "mismatches": []
+  },
+  "troop:yeti": {
+   "status": "verified",
+   "page": "Yeti",
+   "levelsCompared": 9,
+   "mismatches": []
+  },
+  "wall:wall": {
+   "status": "verified",
+   "page": "Wall/Home Village",
+   "levelsCompared": 20,
+   "mismatches": []
+  }
+ }
+}

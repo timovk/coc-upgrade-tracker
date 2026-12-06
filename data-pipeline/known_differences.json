@@ -1,0 +1,19 @@
+{
+  "_comment": "Reviewed differences between the game files and the wiki. Key: <itemId>|L<level>|<field>. Reviewed 2026-12-06 against coc.py 4.0.0 (game files, Dec 2025) and clashofclans.js 5.1.21 (same game version, independent parser). Re-review after every data update: an entry only applies while the game value is unchanged.",
+  "building:cannon|L2|th": {"game": 2, "explanation": "Game files from Dec 2025 and Dec 2026 both say TH2. The wiki entry is a long-standing error."},
+  "building:elixir-collector|L2|th": {"game": 2, "explanation": "Game files from Dec 2025 and Dec 2026 both say TH2. The wiki entry is a long-standing error."},
+  "building:gold-mine|L2|th": {"game": 2, "explanation": "Game files from Dec 2025 and Dec 2026 both say TH2. The wiki entry is a long-standing error."},
+  "building:inferno-tower|L5|cost": {"game": 4000000, "explanation": "Game files from Dec 2025 and Dec 2026 both say 4,000,000. The wiki entry is a long-standing error."},
+  "building:revenge-tower|L2|time": {"game": 950400, "explanation": "Reduced from 14d to 11d in the TH19 rebalance (16 Nov 2026). The wiki still shows the old time."},
+  "trap:seeking-air-mine|L3|time": {"game": 43200, "explanation": "Reduced from 1d to 12h in the TH19 rebalance. The wiki still shows the old time."},
+  "trap:bomb|L4|time": {"game": 1800, "explanation": "Game files from Dec 2025 and Dec 2026 both say 30 min. The wiki entry is a long-standing error."},
+  "trap:tornado-trap|L1|cost": {"game": 1000000, "explanation": "Game files from Dec 2025 and Dec 2026 both say 1,000,000. The wiki entry is a long-standing error."},
+  "equipment:stun-blaster|L6|shinyOre": {"game": 840, "explanation": "clashofclans.js reads 840 from the same files, and every common item costs 840 at this level. The wiki's 940 is a typo."},
+  "hero:barbarian-king|L83|cost": {"game": 190000, "explanation": "Reduced in the TH19 rebalance (210k in Dec 2025, then 195k, now 190k). clashofclans.js agrees with the game value."},
+  "hero:barbarian-king|L84|cost": {"game": 195000, "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."},
+  "hero:barbarian-king|L85|cost": {"game": 200000, "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."},
+  "hero:barbarian-king|L86|cost": {"game": 215000, "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."},
+  "hero:barbarian-king|L87|cost": {"game": 225000, "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."},
+  "hero:barbarian-king|L88|cost": {"game": 235000, "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."},
+  "hero:barbarian-king|L89|cost": {"game": 245000, "explanation": "Reduced in the TH19 rebalance. clashofclans.js agrees with the game value."}
+}
