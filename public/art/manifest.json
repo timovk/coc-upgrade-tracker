@@ -1,0 +1,1350 @@
+{
+ "generatedAt": "2026-12-07T00:40:31+00:00",
+ "notice": "Clash of Clans artwork (c) Supercell, used under Supercell's Fan Content Policy. Images downloaded from the Clash of Clans Wiki (Fandom).",
+ "policy": "https://www.supercell.com/fan-content-policy",
+ "art": {
+  "item:building:air-defense": {
+   "path": "art/item/building-air-defense.webp",
+   "file": "Air_Defense17.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Air_Defense17.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:air-sweeper": {
+   "path": "art/item/building-air-sweeper.webp",
+   "file": "Air_Sweeper7.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Air_Sweeper7.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:archer-tower": {
+   "path": "art/item/building-archer-tower.webp",
+   "file": "Archer_Tower21.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Archer_Tower21.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:army-camp": {
+   "path": "art/item/building-army-camp.webp",
+   "file": "Army_Camp14.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Army_Camp14.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:barracks": {
+   "path": "art/item/building-barracks.webp",
+   "file": "Barracks19.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Barracks19.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:blacksmith": {
+   "path": "art/item/building-blacksmith.webp",
+   "file": "Blacksmith9.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Blacksmith9.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:bomb-tower": {
+   "path": "art/item/building-bomb-tower.webp",
+   "file": "Bomb_Tower13.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Bomb_Tower13.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:builders-hut": {
+   "path": "art/item/building-builders-hut.webp",
+   "file": "Builders_Hut9.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Builders_Hut9.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:cannon": {
+   "path": "art/item/building-cannon.webp",
+   "file": "Cannon21.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Cannon21.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:clan-castle": {
+   "path": "art/item/building-clan-castle.webp",
+   "file": "Clan_Castle15.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Clan_Castle15.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:dark-barracks": {
+   "path": "art/item/building-dark-barracks.webp",
+   "file": "Dark_Barracks13.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Barracks13.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:dark-elixir-drill": {
+   "path": "art/item/building-dark-elixir-drill.webp",
+   "file": "Dark_Elixir_Drill12.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Elixir_Drill12.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:dark-elixir-storage": {
+   "path": "art/item/building-dark-elixir-storage.webp",
+   "file": "Dark_Elixir_Storage14.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Elixir_Storage14.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:dark-spell-factory": {
+   "path": "art/item/building-dark-spell-factory.webp",
+   "file": "Dark_Spell_Factory8.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Spell_Factory8.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:eagle-artillery": {
+   "path": "art/item/building-eagle-artillery.webp",
+   "file": "Eagle_Artillery7.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Eagle_Artillery7.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:elixir-collector": {
+   "path": "art/item/building-elixir-collector.webp",
+   "file": "Elixir_Collector18.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Elixir_Collector18.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:elixir-storage": {
+   "path": "art/item/building-elixir-storage.webp",
+   "file": "Elixir_Storage20.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Elixir_Storage20.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:firecracker-tower": {
+   "path": "art/item/building-firecracker-tower.webp",
+   "file": "Firecracker_Tower2.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Firecracker_Tower2.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:firespitter": {
+   "path": "art/item/building-firespitter.webp",
+   "file": "Firespitter3.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Firespitter3.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:gold-mine": {
+   "path": "art/item/building-gold-mine.webp",
+   "file": "Gold_Mine18.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Gold_Mine18.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:gold-storage": {
+   "path": "art/item/building-gold-storage.webp",
+   "file": "Gold_Storage20.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Gold_Storage20.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:guardian-shrine": {
+   "path": "art/item/building-guardian-shrine.webp",
+   "file": "Guardian_Shrine_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Guardian_Shrine_info.png",
+   "downloaded": "2026-12-07",
+   "page": "Guardian Shrine"
+  },
+  "item:building:helper-hut": {
+   "path": "art/item/building-helper-hut.webp",
+   "file": "Helper_Hut.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Helper_Hut.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:hero-hall": {
+   "path": "art/item/building-hero-hall.webp",
+   "file": "Hero_Hall13.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Hero_Hall13.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:hidden-tesla": {
+   "path": "art/item/building-hidden-tesla.webp",
+   "file": "Hidden_Tesla18.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Hidden_Tesla18.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:inferno-tower": {
+   "path": "art/item/building-inferno-tower.webp",
+   "file": "Inferno_Tower12_Single.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Inferno_Tower12_Single.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:laboratory": {
+   "path": "art/item/building-laboratory.webp",
+   "file": "Laboratory17.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Laboratory17.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:monolith": {
+   "path": "art/item/building-monolith.webp",
+   "file": "Monolith5.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Monolith5.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:mortar": {
+   "path": "art/item/building-mortar.webp",
+   "file": "Mortar18.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Mortar18.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:multi-archer-tower": {
+   "path": "art/item/building-multi-archer-tower.webp",
+   "file": "Multi-Archer_Tower5.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Multi-Archer_Tower5.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:multi-gear-tower": {
+   "path": "art/item/building-multi-gear-tower.webp",
+   "file": "Multi-Gear_Tower4_LongRange.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Multi-Gear_Tower4_LongRange.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:pet-house": {
+   "path": "art/item/building-pet-house.webp",
+   "file": "Pet_House12.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Pet_House12.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:revenge-tower": {
+   "path": "art/item/building-revenge-tower.webp",
+   "file": "Revenge_Tower2_Dormant.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Revenge_Tower2_Dormant.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:ricochet-cannon": {
+   "path": "art/item/building-ricochet-cannon.webp",
+   "file": "Ricochet_Cannon5.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Ricochet_Cannon5.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:scattershot": {
+   "path": "art/item/building-scattershot.webp",
+   "file": "Scattershot7.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Scattershot7.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:spell-factory": {
+   "path": "art/item/building-spell-factory.webp",
+   "file": "Spell_Factory10.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Spell_Factory10.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:spell-tower": {
+   "path": "art/item/building-spell-tower.webp",
+   "file": "Spell_Tower4_Rage.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Spell_Tower4_Rage.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:spiky-tower": {
+   "path": "art/item/building-spiky-tower.webp",
+   "file": "Spiky_Tower2.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Spiky_Tower2.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:squad-barracks": {
+   "path": "art/item/building-squad-barracks.webp",
+   "file": "Squad_Barracks12.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Squad_Barracks12.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:super-wizard-tower": {
+   "path": "art/item/building-super-wizard-tower.webp",
+   "file": "Super_Wizard_Tower2.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Super_Wizard_Tower2.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:town-hall": {
+   "path": "art/item/building-town-hall.webp",
+   "file": "Town_Hall19.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall19.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:wizard-tower": {
+   "path": "art/item/building-wizard-tower.webp",
+   "file": "Wizard_Tower17.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Wizard_Tower17.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:workshop": {
+   "path": "art/item/building-workshop.webp",
+   "file": "Workshop9.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Workshop9.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:building:x-bow": {
+   "path": "art/item/building-x-bow.webp",
+   "file": "X-Bow14_Ground.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:X-Bow14_Ground.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:action-figure": {
+   "path": "art/item/equipment-action-figure.webp",
+   "file": "Action_Figure.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Action_Figure.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:archer-puppet": {
+   "path": "art/item/equipment-archer-puppet.webp",
+   "file": "Archer_Puppet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Archer_Puppet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:barbarian-puppet": {
+   "path": "art/item/equipment-barbarian-puppet.webp",
+   "file": "Barbarian_Puppet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Barbarian_Puppet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:blizzard-axe": {
+   "path": "art/item/equipment-blizzard-axe.webp",
+   "file": "Blizzard_Axe.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Blizzard_Axe.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:dark-crown": {
+   "path": "art/item/equipment-dark-crown.webp",
+   "file": "Dark_Crown.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Crown.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:dark-orb": {
+   "path": "art/item/equipment-dark-orb.webp",
+   "file": "Dark_Orb.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Orb.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:earthquake-boots": {
+   "path": "art/item/equipment-earthquake-boots.webp",
+   "file": "Earthquake_Boots.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Earthquake_Boots.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:electro-boots": {
+   "path": "art/item/equipment-electro-boots.webp",
+   "file": "Electro_Boots.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Electro_Boots.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:electro-fangs": {
+   "path": "art/item/equipment-electro-fangs.webp",
+   "file": "Electro_Fangs.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Electro_Fangs.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:eternal-tome": {
+   "path": "art/item/equipment-eternal-tome.webp",
+   "file": "Eternal_Tome.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Eternal_Tome.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:fire-heart": {
+   "path": "art/item/equipment-fire-heart.webp",
+   "file": "Fire_Heart.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Fire_Heart.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:fireball": {
+   "path": "art/item/equipment-fireball.webp",
+   "file": "Fireball_Equipment.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Fireball_Equipment.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:flame-blower": {
+   "path": "art/item/equipment-flame-blower.webp",
+   "file": "Flame_Blower.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Flame_Blower.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:frost-flake": {
+   "path": "art/item/equipment-frost-flake.webp",
+   "file": "Frost_Flake.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Frost_Flake.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:frozen-arrow": {
+   "path": "art/item/equipment-frozen-arrow.webp",
+   "file": "Frozen_Arrow.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Frozen_Arrow.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:giant-arrow": {
+   "path": "art/item/equipment-giant-arrow.webp",
+   "file": "Giant_Arrow.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Giant_Arrow.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:giant-gauntlet": {
+   "path": "art/item/equipment-giant-gauntlet.webp",
+   "file": "Giant_Gauntlet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Giant_Gauntlet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:haste-vial": {
+   "path": "art/item/equipment-haste-vial.webp",
+   "file": "Haste_Vial.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Haste_Vial.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:healer-puppet": {
+   "path": "art/item/equipment-healer-puppet.webp",
+   "file": "Healer_Puppet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Healer_Puppet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:healing-tome": {
+   "path": "art/item/equipment-healing-tome.webp",
+   "file": "Healing_Tome.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Healing_Tome.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:henchmen-puppet": {
+   "path": "art/item/equipment-henchmen-puppet.webp",
+   "file": "Henchmen_Puppet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Henchmen_Puppet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:heroic-torch": {
+   "path": "art/item/equipment-heroic-torch.webp",
+   "file": "Heroic_Torch.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Heroic_Torch.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:hog-rider-puppet": {
+   "path": "art/item/equipment-hog-rider-puppet.webp",
+   "file": "Hog_Rider_Puppet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Hog_Rider_Puppet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:lavaloon-puppet": {
+   "path": "art/item/equipment-lavaloon-puppet.webp",
+   "file": "Lavaloon_Puppet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Lavaloon_Puppet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:life-gem": {
+   "path": "art/item/equipment-life-gem.webp",
+   "file": "Life_Gem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Life_Gem.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:magic-mirror": {
+   "path": "art/item/equipment-magic-mirror.webp",
+   "file": "Magic_Mirror.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Magic_Mirror.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:metal-pants": {
+   "path": "art/item/equipment-metal-pants.webp",
+   "file": "Metal_Pants.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Metal_Pants.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:meteor-staff": {
+   "path": "art/item/equipment-meteor-staff.webp",
+   "file": "Meteor_Staff.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Meteor_Staff.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:monolith-arrow": {
+   "path": "art/item/equipment-monolith-arrow.webp",
+   "file": "Monolith_Arrow.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Monolith_Arrow.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:noble-iron": {
+   "path": "art/item/equipment-noble-iron.webp",
+   "file": "Noble_Iron.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Noble_Iron.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:portal-pendant": {
+   "path": "art/item/equipment-portal-pendant.webp",
+   "file": "Portal_Pendant.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Portal_Pendant.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:rage-gem": {
+   "path": "art/item/equipment-rage-gem.webp",
+   "file": "Rage_Gem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Rage_Gem.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:rage-vial": {
+   "path": "art/item/equipment-rage-vial.webp",
+   "file": "Rage_Vial.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Rage_Vial.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:revenge-deck": {
+   "path": "art/item/equipment-revenge-deck.webp",
+   "file": "Revenge_Deck.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Revenge_Deck.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:rocket-backpack": {
+   "path": "art/item/equipment-rocket-backpack.webp",
+   "file": "Rocket_Backpack.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Rocket_Backpack.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:rocket-spear": {
+   "path": "art/item/equipment-rocket-spear.webp",
+   "file": "Rocket_Spear.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Rocket_Spear.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:royal-gem": {
+   "path": "art/item/equipment-royal-gem.webp",
+   "file": "Royal_Gem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Royal_Gem.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:seeking-shield": {
+   "path": "art/item/equipment-seeking-shield.webp",
+   "file": "Seeking_Shield.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Seeking_Shield.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:snake-bracelet": {
+   "path": "art/item/equipment-snake-bracelet.webp",
+   "file": "Snake_Bracelet.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Snake_Bracelet.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:spiky-ball": {
+   "path": "art/item/equipment-spiky-ball.webp",
+   "file": "Spiky_Ball.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Spiky_Ball.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:stick-horse": {
+   "path": "art/item/equipment-stick-horse.webp",
+   "file": "Stick_Horse.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Stick_Horse.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:stun-blaster": {
+   "path": "art/item/equipment-stun-blaster.webp",
+   "file": "Stun_Blaster.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Stun_Blaster.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:equipment:vampstache": {
+   "path": "art/item/equipment-vampstache.webp",
+   "file": "Vampstache.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Vampstache.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:gearUp:archer-tower": {
+   "path": "art/item/gearUp-archer-tower.webp",
+   "file": "Archer_Tower_level5_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Archer_Tower_level5_info.png",
+   "downloaded": "2026-12-07",
+   "page": "Archer Tower/Home Village"
+  },
+  "item:gearUp:cannon": {
+   "path": "art/item/gearUp-cannon.webp",
+   "file": "Cannon_level6_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Cannon_level6_info.png",
+   "downloaded": "2026-12-07",
+   "page": "Cannon/Home Village"
+  },
+  "item:gearUp:mortar": {
+   "path": "art/item/gearUp-mortar.webp",
+   "file": "Mortar_level3_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Mortar_level3_info.png",
+   "downloaded": "2026-12-07",
+   "page": "Mortar"
+  },
+  "item:guardian:logger": {
+   "path": "art/item/guardian-logger.webp",
+   "file": "Avatar_Logger.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Logger.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:guardian:longshot": {
+   "path": "art/item/guardian-longshot.webp",
+   "file": "Avatar_Longshot.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Longshot.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:guardian:smasher": {
+   "path": "art/item/guardian-smasher.webp",
+   "file": "Avatar_Smasher.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Smasher.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:hero:archer-queen": {
+   "path": "art/item/hero-archer-queen.webp",
+   "file": "Avatar_Hero_Archer_Queen.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hero_Archer_Queen.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:hero:barbarian-king": {
+   "path": "art/item/hero-barbarian-king.webp",
+   "file": "Avatar_Hero_Barbarian_King.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hero_Barbarian_King.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:hero:dragon-duke": {
+   "path": "art/item/hero-dragon-duke.webp",
+   "file": "Avatar_Hero_Dragon_Duke.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hero_Dragon_Duke.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:hero:grand-warden": {
+   "path": "art/item/hero-grand-warden.webp",
+   "file": "Avatar_Hero_Grand_Warden.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hero_Grand_Warden.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:hero:minion-prince": {
+   "path": "art/item/hero-minion-prince.webp",
+   "file": "Avatar_Hero_Minion_Prince.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hero_Minion_Prince.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:hero:royal-champion": {
+   "path": "art/item/hero-royal-champion.webp",
+   "file": "Avatar_Hero_Royal_Champion.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hero_Royal_Champion.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:angry-jelly": {
+   "path": "art/item/pet-angry-jelly.webp",
+   "file": "Avatar_Angry_Jelly.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Angry_Jelly.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:diggy": {
+   "path": "art/item/pet-diggy.webp",
+   "file": "Avatar_Diggy.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Diggy.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:electro-owl": {
+   "path": "art/item/pet-electro-owl.webp",
+   "file": "Avatar_Electro_Owl.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Electro_Owl.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:frosty": {
+   "path": "art/item/pet-frosty.webp",
+   "file": "Avatar_Frosty.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Frosty.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:greedy-raven": {
+   "path": "art/item/pet-greedy-raven.webp",
+   "file": "Avatar_Greedy_Raven.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Greedy_Raven.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:lassi": {
+   "path": "art/item/pet-lassi.webp",
+   "file": "Avatar_L.A.S.S.I.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_L.A.S.S.I.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:mighty-yak": {
+   "path": "art/item/pet-mighty-yak.webp",
+   "file": "Avatar_Mighty_Yak.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Mighty_Yak.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:phoenix": {
+   "path": "art/item/pet-phoenix.webp",
+   "file": "Avatar_Phoenix.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Phoenix.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:poison-lizard": {
+   "path": "art/item/pet-poison-lizard.webp",
+   "file": "Avatar_Poison_Lizard.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Poison_Lizard.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:sneezy": {
+   "path": "art/item/pet-sneezy.webp",
+   "file": "Avatar_Sneezy.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Sneezy.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:spirit-fox": {
+   "path": "art/item/pet-spirit-fox.webp",
+   "file": "Avatar_Spirit_Fox.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Spirit_Fox.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:pet:unicorn": {
+   "path": "art/item/pet-unicorn.webp",
+   "file": "Avatar_Unicorn.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Unicorn.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:battle-blimp": {
+   "path": "art/item/siege-battle-blimp.webp",
+   "file": "Avatar_Battle_Blimp.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Battle_Blimp.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:battle-drill": {
+   "path": "art/item/siege-battle-drill.webp",
+   "file": "Avatar_Battle_Drill.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Battle_Drill.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:flame-flinger": {
+   "path": "art/item/siege-flame-flinger.webp",
+   "file": "Avatar_Flame_Flinger.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Flame_Flinger.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:log-launcher": {
+   "path": "art/item/siege-log-launcher.webp",
+   "file": "Avatar_Log_Launcher.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Log_Launcher.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:siege-barracks": {
+   "path": "art/item/siege-siege-barracks.webp",
+   "file": "Avatar_Siege_Barracks.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Siege_Barracks.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:sky-wagon": {
+   "path": "art/item/siege-sky-wagon.webp",
+   "file": "Avatar_Sky_Wagon.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Sky_Wagon.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:stone-slammer": {
+   "path": "art/item/siege-stone-slammer.webp",
+   "file": "Avatar_Stone_Slammer.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Stone_Slammer.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:troop-launcher": {
+   "path": "art/item/siege-troop-launcher.webp",
+   "file": "Avatar_Troop_Launcher.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Troop_Launcher.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:siege:wall-wrecker": {
+   "path": "art/item/siege-wall-wrecker.webp",
+   "file": "Avatar_Wall_Wrecker.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Wall_Wrecker.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:angry-spell": {
+   "path": "art/item/spell-angry-spell.webp",
+   "file": "Angry_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Angry_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:bat-spell": {
+   "path": "art/item/spell-bat-spell.webp",
+   "file": "Bat_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Bat_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:clone-spell": {
+   "path": "art/item/spell-clone-spell.webp",
+   "file": "Avatar_Clone_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Clone_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:earthquake-spell": {
+   "path": "art/item/spell-earthquake-spell.webp",
+   "file": "Avatar_Earthquake_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Earthquake_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:freeze-spell": {
+   "path": "art/item/spell-freeze-spell.webp",
+   "file": "Avatar_Freeze_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Freeze_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:haste-spell": {
+   "path": "art/item/spell-haste-spell.webp",
+   "file": "Avatar_Haste_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Haste_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:healing-spell": {
+   "path": "art/item/spell-healing-spell.webp",
+   "file": "Avatar_Healing_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Healing_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:heroic-spell": {
+   "path": "art/item/spell-heroic-spell.webp",
+   "file": "Heroic_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Heroic_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:ice-block-spell": {
+   "path": "art/item/spell-ice-block-spell.webp",
+   "file": "Ice_Block_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Ice_Block_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:invisibility-spell": {
+   "path": "art/item/spell-invisibility-spell.webp",
+   "file": "Invisibility_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Invisibility_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:jump-spell": {
+   "path": "art/item/spell-jump-spell.webp",
+   "file": "Avatar_Jump_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Jump_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:lightning-spell": {
+   "path": "art/item/spell-lightning-spell.webp",
+   "file": "Avatar_Lightning_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Lightning_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:overgrowth-spell": {
+   "path": "art/item/spell-overgrowth-spell.webp",
+   "file": "Overgrowth_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Overgrowth_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:poison-spell": {
+   "path": "art/item/spell-poison-spell.webp",
+   "file": "Avatar_Poison_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Poison_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:rage-spell": {
+   "path": "art/item/spell-rage-spell.webp",
+   "file": "Avatar_Rage_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Rage_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:recall-spell": {
+   "path": "art/item/spell-recall-spell.webp",
+   "file": "Recall_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Recall_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:revive-spell": {
+   "path": "art/item/spell-revive-spell.webp",
+   "file": "Avatar_Revive_Spell2.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Revive_Spell2.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:skeleton-spell": {
+   "path": "art/item/spell-skeleton-spell.webp",
+   "file": "Avatar_Skeleton_Spell.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Skeleton_Spell.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:spell:totem-spell": {
+   "path": "art/item/spell-totem-spell.webp",
+   "file": "Totem_Spell_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Totem_Spell_info.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:baby-dragon-squad": {
+   "path": "art/item/squad-baby-dragon-squad.webp",
+   "file": "Avatar_Baby_Dragon_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Baby_Dragon_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:barch-squad": {
+   "path": "art/item/squad-barch-squad.webp",
+   "file": "Avatar_Barch_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Barch_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:dragons-squad": {
+   "path": "art/item/squad-dragons-squad.webp",
+   "file": "Avatar_Dragons_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Dragons_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:giant-wizard-squad": {
+   "path": "art/item/squad-giant-wizard-squad.webp",
+   "file": "Avatar_Giant_Wizard_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Giant_Wizard_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:golem-witch-squad": {
+   "path": "art/item/squad-golem-witch-squad.webp",
+   "file": "Avatar_Golem_Witch_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Golem_Witch_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:healer-squad": {
+   "path": "art/item/squad-healer-squad.webp",
+   "file": "Avatar_Healer_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Healer_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:hog-rider-squad": {
+   "path": "art/item/squad-hog-rider-squad.webp",
+   "file": "Avatar_Hog_Rider_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hog_Rider_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:miner-squad": {
+   "path": "art/item/squad-miner-squad.webp",
+   "file": "Avatar_Miner_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Miner_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:minion-squad": {
+   "path": "art/item/squad-minion-squad.webp",
+   "file": "Avatar_Minion_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Minion_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:pekka-titan-squad": {
+   "path": "art/item/squad-pekka-titan-squad.webp",
+   "file": "Avatar_P.E.K.K.A_Titan_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_P.E.K.K.A_Titan_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:squad:wall-breaker-squad": {
+   "path": "art/item/squad-wall-breaker-squad.webp",
+   "file": "Avatar_Wall_Breaker_Squad.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Wall_Breaker_Squad.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:air-bomb": {
+   "path": "art/item/trap-air-bomb.webp",
+   "file": "Air_Bomb14.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Air_Bomb14.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:bomb": {
+   "path": "art/item/trap-bomb.webp",
+   "file": "Bomb13.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Bomb13.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:giant-bomb": {
+   "path": "art/item/trap-giant-bomb.webp",
+   "file": "Giant_Bomb11.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Giant_Bomb11.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:giga-bomb": {
+   "path": "art/item/trap-giga-bomb.webp",
+   "file": "Giga_Bomb4.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Giga_Bomb4.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:seeking-air-mine": {
+   "path": "art/item/trap-seeking-air-mine.webp",
+   "file": "Seeking_Air_Mine7.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Seeking_Air_Mine7.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:skeleton-trap": {
+   "path": "art/item/trap-skeleton-trap.webp",
+   "file": "Skeleton_Trap_info.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Skeleton_Trap_info.png",
+   "downloaded": "2026-12-07",
+   "page": "Skeleton Trap"
+  },
+  "item:trap:spring-trap": {
+   "path": "art/item/trap-spring-trap.webp",
+   "file": "Spring_Trap14.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Spring_Trap14.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:trap:tornado-trap": {
+   "path": "art/item/trap-tornado-trap.webp",
+   "file": "Tornado_Trap2.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Tornado_Trap2.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:apprentice-warden": {
+   "path": "art/item/troop-apprentice-warden.webp",
+   "file": "Avatar_Apprentice_Warden.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Apprentice_Warden.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:archer": {
+   "path": "art/item/troop-archer.webp",
+   "file": "Avatar_Archer.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Archer.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:baby-dragon": {
+   "path": "art/item/troop-baby-dragon.webp",
+   "file": "Avatar_Baby_Dragon.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Baby_Dragon.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:balloon": {
+   "path": "art/item/troop-balloon.webp",
+   "file": "Avatar_Balloon.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Balloon.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:barbarian": {
+   "path": "art/item/troop-barbarian.webp",
+   "file": "Avatar_Barbarian.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Barbarian.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:bowler": {
+   "path": "art/item/troop-bowler.webp",
+   "file": "Avatar_Bowler.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Bowler.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:dragon": {
+   "path": "art/item/troop-dragon.webp",
+   "file": "Avatar_Dragon.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Dragon.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:dragon-rider": {
+   "path": "art/item/troop-dragon-rider.webp",
+   "file": "Avatar_Dragon_Rider.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Dragon_Rider.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:druid": {
+   "path": "art/item/troop-druid.webp",
+   "file": "Avatar_Druid.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Druid.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:electro-dragon": {
+   "path": "art/item/troop-electro-dragon.webp",
+   "file": "Avatar_Electro_Dragon.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Electro_Dragon.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:electro-titan": {
+   "path": "art/item/troop-electro-titan.webp",
+   "file": "Avatar_Electro_Titan.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Electro_Titan.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:furnace": {
+   "path": "art/item/troop-furnace.webp",
+   "file": "Avatar_Furnace.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Furnace.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:giant": {
+   "path": "art/item/troop-giant.webp",
+   "file": "Avatar_Giant.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Giant.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:goblin": {
+   "path": "art/item/troop-goblin.webp",
+   "file": "Avatar_Goblin.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Goblin.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:golem": {
+   "path": "art/item/troop-golem.webp",
+   "file": "Avatar_Golem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Golem.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:headhunter": {
+   "path": "art/item/troop-headhunter.webp",
+   "file": "Avatar_Headhunter.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Headhunter.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:healer": {
+   "path": "art/item/troop-healer.webp",
+   "file": "Avatar_Healer.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Healer.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:hog-rider": {
+   "path": "art/item/troop-hog-rider.webp",
+   "file": "Avatar_Hog_Rider.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Hog_Rider.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:ice-golem": {
+   "path": "art/item/troop-ice-golem.webp",
+   "file": "Avatar_Ice_Golem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Ice_Golem.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:lava-hound": {
+   "path": "art/item/troop-lava-hound.webp",
+   "file": "Avatar_Lava_Hound.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Lava_Hound.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:meteor-golem": {
+   "path": "art/item/troop-meteor-golem.webp",
+   "file": "Avatar_Meteor_Golem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Meteor_Golem.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:miner": {
+   "path": "art/item/troop-miner.webp",
+   "file": "Avatar_Miner.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Miner.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:minion": {
+   "path": "art/item/troop-minion.webp",
+   "file": "Avatar_Minion.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Minion.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:pekka": {
+   "path": "art/item/troop-pekka.webp",
+   "file": "Avatar_P.E.K.K.A.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_P.E.K.K.A.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:root-rider": {
+   "path": "art/item/troop-root-rider.webp",
+   "file": "Avatar_Root_Rider.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Root_Rider.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:ruin-witch": {
+   "path": "art/item/troop-ruin-witch.webp",
+   "file": "Avatar_Ruin_Witch.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Ruin_Witch.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:thrower": {
+   "path": "art/item/troop-thrower.webp",
+   "file": "Avatar_Thrower.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Thrower.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:valkyrie": {
+   "path": "art/item/troop-valkyrie.webp",
+   "file": "Avatar_Valkyrie.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Valkyrie.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:wall-breaker": {
+   "path": "art/item/troop-wall-breaker.webp",
+   "file": "Avatar_Wall_Breaker.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Wall_Breaker.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:witch": {
+   "path": "art/item/troop-witch.webp",
+   "file": "Avatar_Witch.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Witch.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:wizard": {
+   "path": "art/item/troop-wizard.webp",
+   "file": "Avatar_Wizard.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Wizard.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:troop:yeti": {
+   "path": "art/item/troop-yeti.webp",
+   "file": "Avatar_Yeti.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Avatar_Yeti.png",
+   "downloaded": "2026-12-07"
+  },
+  "item:wall:wall": {
+   "path": "art/item/wall-wall.webp",
+   "file": "Wall20.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Wall20.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:builder": {
+   "path": "art/res/builder.webp",
+   "file": "Builder.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Builder.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:darkElixir": {
+   "path": "art/res/darkElixir.webp",
+   "file": "Dark_Elixir.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Dark_Elixir.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:elixir": {
+   "path": "art/res/elixir.webp",
+   "file": "Elixir.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Elixir.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:gems": {
+   "path": "art/res/gems.webp",
+   "file": "Gem.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Gem.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:glowyOre": {
+   "path": "art/res/glowyOre.webp",
+   "file": "Glowy_Ore.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Glowy_Ore.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:gold": {
+   "path": "art/res/gold.webp",
+   "file": "Gold.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Gold.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:raidMedals": {
+   "path": "art/res/raidMedals.webp",
+   "file": "Raid_Medal.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Raid_Medal.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:shinyOre": {
+   "path": "art/res/shinyOre.webp",
+   "file": "Shiny_Ore.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Shiny_Ore.png",
+   "downloaded": "2026-12-07"
+  },
+  "res:starryOre": {
+   "path": "art/res/starryOre.webp",
+   "file": "Starry_Ore.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Starry_Ore.png",
+   "downloaded": "2026-12-07"
+  },
+  "th:1": {
+   "path": "art/th/1.webp",
+   "file": "Town_Hall1.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall1.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:10": {
+   "path": "art/th/10.webp",
+   "file": "Town_Hall10.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall10.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:11": {
+   "path": "art/th/11.webp",
+   "file": "Town_Hall11.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall11.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:12": {
+   "path": "art/th/12.webp",
+   "file": "Town_Hall12.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall12.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:13": {
+   "path": "art/th/13.webp",
+   "file": "Town_Hall13.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall13.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:14": {
+   "path": "art/th/14.webp",
+   "file": "Town_Hall14.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall14.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:15": {
+   "path": "art/th/15.webp",
+   "file": "Town_Hall15.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall15.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:16": {
+   "path": "art/th/16.webp",
+   "file": "Town_Hall16.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall16.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:17": {
+   "path": "art/th/17.webp",
+   "file": "Town_Hall17.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall17.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:18": {
+   "path": "art/th/18.webp",
+   "file": "Town_Hall18.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall18.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:19": {
+   "path": "art/th/19.webp",
+   "file": "Town_Hall19.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall19.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:2": {
+   "path": "art/th/2.webp",
+   "file": "Town_Hall2.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall2.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:3": {
+   "path": "art/th/3.webp",
+   "file": "Town_Hall3.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall3.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:4": {
+   "path": "art/th/4.webp",
+   "file": "Town_Hall4.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall4.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:5": {
+   "path": "art/th/5.webp",
+   "file": "Town_Hall5.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall5.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:6": {
+   "path": "art/th/6.webp",
+   "file": "Town_Hall6.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall6.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:7": {
+   "path": "art/th/7.webp",
+   "file": "Town_Hall7.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall7.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:8": {
+   "path": "art/th/8.webp",
+   "file": "Town_Hall8.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall8.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  },
+  "th:9": {
+   "path": "art/th/9.webp",
+   "file": "Town_Hall9.png",
+   "source": "https://clashofclans.fandom.com/wiki/File:Town_Hall9.png",
+   "downloaded": "2026-12-07",
+   "page": "Town Hall"
+  }
+ },
+ "missing": [
+  "item:equipment:invisibility-vial",
+  "item:equipment:shield-brooch",
+  "item:squad:balloon-squad"
+ ]
+}
