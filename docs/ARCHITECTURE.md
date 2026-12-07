@@ -62,11 +62,13 @@ There is no backend, account or tracking. The browser fetches only the app's own
 │   ├── data/verification.json # generated wiki cross-check results
 │   ├── manifest.webmanifest   # PWA manifest
 │   ├── sw.js                  # service worker (offline cache)
+│   ├── art/                   # official game artwork (WebP) + manifest.json with provenance
 │   └── icons/                 # app icons (original artwork)
 ├── data-pipeline/
 │   ├── build_data.py          # fetch → decode → normalise → validate → write
 │   ├── coc_csv.py             # decoding and CSV helpers
 │   ├── verify_wiki.py         # compares every level against wiki tables
+│   ├── fetch_art.py           # downloads and resizes the game artwork, writes public/art/manifest.json
 │   └── tests/                 # unittest for decoding and conventions
 ├── src/
 │   ├── main.tsx               # bootstrap, service worker registration
@@ -83,7 +85,8 @@ There is no backend, account or tracking. The browser fetches only the app's own
 │   │   └── format.ts          # number, duration and date formatting
 │   ├── state/                 # schema.ts, migrations.ts, actions.ts (pure transitions), io.ts
 │   ├── test/fixtures.ts       # real game data + synthetic items for tests
-│   └── ui/                    # store.ts (autosave), router.ts, components/ and screens/
+│   ├── styles.css             # design tokens and every class (see DESIGN.md)
+│   └── ui/                    # store.ts (autosave), router.ts, art.ts (art manifest), components/ and screens/
 └── docs/                      # this folder
 ```
 
@@ -93,7 +96,8 @@ There is no backend, account or tracking. The browser fetches only the app's own
 * **Backups.** Settings has *Export JSON* (downloads a file), *Import JSON* (validated and migrated), and the 3 newest snapshots under a separate key: one a day, plus one before every import, restore and reset.
 * **Schema migrations.** User state carries `schema: n`, and `state/migrations.ts` upgrades older saves step by step.
 * **Data/state mismatch.** If a saved item no longer exists in a newer data file, it is kept but flagged. If a saved level is above the new maximum, the app warns instead of truncating it silently.
-* **Offline.** The service worker pre-caches the shell and the data files. The page and `game-data.json` are fetched network-first (the cached copy is used only offline), so a data update shows up on the next online visit; hashed build assets are cache-first.
+* **Offline.** The service worker pre-caches the shell and the data files. The page and `game-data.json` are fetched network-first (the cached copy is used only offline), so a data update shows up on the next online visit; hashed build assets and the artwork images are cache-first.
+* **Artwork is optional.** `ui/art.ts` loads `art/manifest.json` alongside the game data. If it fails, every screen still works and shows empty frames.
 * **Running upgrades.** An upgrade marked as running completes by itself when its timer passes, as in the game; a matching queue entry is marked done.
 
 ## Deployment

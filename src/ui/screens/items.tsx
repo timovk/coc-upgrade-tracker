@@ -1,23 +1,30 @@
-// Item lists: buildings & traps (+ walls), army (troops, spells, sieges, squads) and heroes (+ pets, guardians).
+// Item ledgers: buildings & traps (+ walls), army (troops, spells, sieges, squads) and heroes
+// (+ pets, guardians). One row per item: art, levels, progress, remaining cost and time, status.
 
 import type { ComponentChildren } from 'preact';
 import { useMemo, useState } from 'preact/hooks';
 import type { Item } from '../../data/types';
 import { countAt, maxLevelAt, unlockTH } from '../../data/gameIndex';
-import { fmtDuration, fmtInt, fmtPct } from '../../engine/format';
+import { fmtInt, fmtPct } from '../../engine/format';
 import { addInto, type Amounts } from '../../engine/amounts';
-import { priceSteps, GROUP_LABEL, itemStatus } from '../../engine/progress';
+import { GROUP_LABEL, type ItemStatus, itemStatus, priceSteps } from '../../engine/progress';
 import { consumedCounts, TOWN_HALL, WALL, wallPieces, wallTargets } from '../../engine/village';
 import { addToQueue, setWalls } from '../../state/actions';
 import { useAppState, useNow, useStore } from '../store';
-import { Btn, Card, Chips, CostView, Empty, Notice, NumberInput, ProgressBar, SearchBox, Select, Sheet, TimeView, VerBadge } from '../components/common';
+import {
+  Art, Btn, CostView, Drawer, Empty, Field, ItemArt, Meter, Note, NumberInput, SearchBox, Section, Select, Tabs, TimeView, VerBadge,
+} from '../components/common';
 import { Icons } from '../components/icons';
 import { ItemSheet } from './itemSheet';
 
 type StatusFilter = 'all' | 'todo' | 'maxed' | 'locked';
 type SortId = 'default' | 'time' | 'name';
 
-export function ItemListScreen({ title, groups, extra, footer }: { title: string; groups: string[]; extra?: ComponentChildren; footer?: ComponentChildren }) {
+interface Row { item: Item; st: ItemStatus; locked: boolean; maxed: boolean; merged: boolean }
+
+export function ItemListScreen({ title, groups, summary, extra, footer }: {
+  title: string; groups: string[]; summary?: ComponentChildren; extra?: ComponentChildren; footer?: ComponentChildren;
+}) {
   const store = useStore();
   const state = useAppState();
   const now = useNow();
@@ -30,7 +37,7 @@ export function ItemListScreen({ title, groups, extra, footer }: { title: string
   const [open, setOpen] = useState<string | null>(null);
 
   const consumed = useMemo(() => consumedCounts(index, state), [index, state]);
-  const rows = useMemo(() => index.items
+  const rows: Row[] = useMemo(() => index.items
     .filter((i) => groups.includes(i.group) && i.id !== TOWN_HALL && i.id !== WALL)
     .map((item) => {
       const st = itemStatus(state, item, consumed, now);
@@ -51,71 +58,120 @@ export function ItemListScreen({ title, groups, extra, footer }: { title: string
   if (sort === 'time') visible.sort((a, b) => b.st.remaining.time - a.st.remaining.time);
   if (sort === 'name') visible.sort((a, b) => a.item.name.localeCompare(b.item.name));
 
-  const groupOptions = [{ id: 'all', label: 'All' }, ...groups.filter((g) => rows.some((r) => r.item.group === g)).map((g) => ({ id: g, label: GROUP_LABEL[g] ?? g }))];
+  const present = groups.filter((g) => rows.some((r) => r.item.group === g));
+  const groupTabs = [
+    { id: 'all', label: 'All', count: rows.filter((r) => !r.locked).length },
+    ...present.map((g) => ({ id: g, label: GROUP_LABEL[g] ?? g, count: rows.filter((r) => r.item.group === g && !r.locked).length })),
+  ];
   const lockedCount = rows.filter((r) => r.locked).length;
   const openItem = open ? index.get(open) : undefined;
+  // Game order with every group shown: break the ledger into its groups.
+  const sections = sort === 'default' && group === 'all' && present.length > 1
+    ? present.map((g) => ({ g, list: visible.filter((r) => r.item.group === g) })).filter((s) => s.list.length)
+    : [{ g: '', list: visible }];
 
   return (
-    <div class="screen">
-      <h1 class="screen-title">{title}</h1>
-      {extra}
-      <div class="toolbar">
-        <SearchBox value={query} onChange={setQuery} placeholder={`Search ${title.toLowerCase()}`} />
-        <Select label="Status" value={statusFilter} onChange={setStatusFilter} options={[
-          { id: 'all', label: 'Available' }, { id: 'todo', label: 'Not maxed' }, { id: 'maxed', label: 'Maxed' }, { id: 'locked', label: `Locked (${lockedCount})` },
-        ]} />
-        <Select label="Sort" value={sort} onChange={setSort} options={[
-          { id: 'default', label: 'Game order' }, { id: 'time', label: 'Most time left' }, { id: 'name', label: 'Name' },
-        ]} />
-      </div>
-      {groupOptions.length > 2 ? <Chips label="Group" options={groupOptions} value={group} onChange={setGroup} /> : null}
-      {visible.length ? (
-        <div class="item-grid">
-          {visible.map(({ item, st, locked, maxed, merged }) => (
-            <button type="button" class={`item-card ${maxed || merged ? 'is-maxed' : ''} ${locked ? 'is-locked' : ''}`} key={item.id} onClick={() => setOpen(item.id)}>
-              <div class="item-card-head">
-                <span class="item-name">{item.name}</span>
-                <VerBadge status={store.verification?.items[item.id]?.status} compact />
-              </div>
-              {locked ? (
-                <span class="muted small">Unlocks at TH{unlockTH(item) ?? '?'}</span>
-              ) : merged ? (
-                <span class="muted small">All merged</span>
-              ) : (
-                <>
-                  <LevelChips levels={st.slots.filter((s) => !s.merged).map((s) => s.level)} max={st.maxAtTH} mergedCount={st.slots.filter((s) => s.merged).length} />
-                  {maxed ? (
-                    <span class="ok-tag"><Icons.check size={14} /> Max for TH{th}</span>
-                  ) : (
-                    <div class="item-remaining small">
-                      <CostView cost={st.remaining.cost} />
-                      {st.remaining.time ? <TimeView time={st.remaining.time} /> : null}
-                    </div>
-                  )}
-                </>
-              )}
-            </button>
-          ))}
+    <div class="page">
+      <header class="page-head">
+        <div>
+          <h1 class="page-title">{title}</h1>
+          <p class="page-sub">Town Hall {th} targets. Tap an item to set levels, queue upgrades or mark one as running.</p>
         </div>
-      ) : <Empty>Nothing matches these filters.</Empty>}
+        {summary ? <div class="page-meta">{summary}</div> : null}
+      </header>
+      {extra}
+      <section class="section">
+        <div class="toolbar" style={{ marginBottom: '0.5rem' }}>
+          <SearchBox value={query} onChange={setQuery} placeholder={`Search ${title.toLowerCase()}`} />
+          <Select label="Status" value={statusFilter} onChange={setStatusFilter} options={[
+            { id: 'all', label: 'Available' }, { id: 'todo', label: 'Not maxed' }, { id: 'maxed', label: 'Maxed' }, { id: 'locked', label: `Locked (${lockedCount})` },
+          ]} />
+          <Select label="Sort" value={sort} onChange={setSort} options={[
+            { id: 'default', label: 'Game order' }, { id: 'time', label: 'Most time left' }, { id: 'name', label: 'Name' },
+          ]} />
+        </div>
+        {groupTabs.length > 2 ? <Tabs label="Group" options={groupTabs} value={group} onChange={setGroup} /> : null}
+        {visible.length ? (
+          <div style={{ marginTop: '0.9rem' }}>
+            <div class="ihead" aria-hidden="true">
+              <span /><span>Item</span><span>Progress</span><span>Remaining cost</span><span class="r">Time left</span><span class="r">Level</span>
+            </div>
+            {sections.map((s) => (
+              <div class={s.g ? 'igroup' : ''} key={s.g || 'flat'}>
+                {s.g ? (
+                  <div class="igroup-head">
+                    <h3>{GROUP_LABEL[s.g] ?? s.g}</h3>
+                    <span class="sec-line" />
+                    <span>{s.list.filter((r) => r.maxed || r.merged).length}/{s.list.length} maxed</span>
+                  </div>
+                ) : null}
+                <div class="ilist">
+                  {s.list.map((r) => <ItemRow key={r.item.id} row={r} th={th} onOpen={() => setOpen(r.item.id)} />)}
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : <Empty>Nothing matches these filters.</Empty>}
+      </section>
       {footer}
       {openItem ? <ItemSheet item={openItem} onClose={() => setOpen(null)} /> : null}
     </div>
   );
 }
 
-function LevelChips({ levels, max, mergedCount }: { levels: number[]; max: number; mergedCount: number }) {
+function ItemRow({ row, th, onOpen }: { row: Row; th: number; onOpen: () => void }) {
+  const store = useStore();
+  const { item, st, locked, maxed, merged } = row;
+  const active = st.slots.filter((s) => !s.merged);
+  let done = 0, total = 0;
+  for (const s of active) { done += Math.min(s.level, s.target); total += s.target; }
+  const p = total ? (done / total) * 100 : 100;
+  const lowest = active.length ? Math.min(...active.map((s) => s.level)) : 0;
+  const finished = maxed || merged;
+  const status = locked
+    ? <span class="status lock"><Icons.lock size={13} /> TH{unlockTH(item) ?? '?'}</span>
+    : merged ? <span class="status max"><Icons.check size={13} /> Merged</span>
+    : maxed ? <span class="status max"><Icons.check size={13} /> Max</span>
+    : <span class="i-lv">{lowest}<small> / {st.maxAtTH}</small></span>;
+  return (
+    <button type="button" class={`irow ${finished ? 'is-max' : ''} ${locked ? 'is-lock' : ''}`} onClick={onOpen}
+      aria-label={`${item.name}: ${locked ? `unlocks at Town Hall ${unlockTH(item) ?? '?'}` : finished ? `max for Town Hall ${th}` : `level ${lowest} of ${st.maxAtTH}`}`}>
+      <ItemArt item={item} size={44} dim={locked} class="i-art" />
+      <span class="i-main">
+        <span class="i-name">{item.name} <VerBadge status={store.verification?.items[item.id]?.status} compact /></span>
+        <span class="i-levels">
+          {locked ? `Unlocks at Town Hall ${unlockTH(item) ?? '?'}` : merged ? 'All copies merged' : <Levels slots={st.slots} max={st.maxAtTH} />}
+        </span>
+      </span>
+      {locked || merged ? <span class="i-prog" /> : (
+        <span class="i-prog" title={`${fmtInt(done)} of ${fmtInt(total)} levels`}><Meter value={p} /><span class="xsmall muted">{fmtPct(p, 0)}</span></span>
+      )}
+      <span class="i-cost">{!locked && !finished ? <CostView cost={st.remaining.cost} /> : null}</span>
+      <span class="i-time">{!locked && st.remaining.time ? <TimeView time={st.remaining.time} /> : null}</span>
+      <span class="i-status">{status}</span>
+      {!locked && !finished ? (
+        <span class="i-meta"><CostView cost={st.remaining.cost} />{st.remaining.time ? <TimeView time={st.remaining.time} /> : null}</span>
+      ) : null}
+    </button>
+  );
+}
+
+/** "L12 ×3 · L11 · Not built" — every distinct level, highest first, maxed levels in green. */
+function Levels({ slots, max }: { slots: ItemStatus['slots']; max: number }) {
   const counts = new Map<number, number>();
-  for (const l of levels) counts.set(l, (counts.get(l) ?? 0) + 1);
+  for (const s of slots) if (!s.merged) counts.set(s.level, (counts.get(s.level) ?? 0) + 1);
+  const merged = slots.filter((s) => s.merged).length;
   const entries = [...counts.entries()].sort((a, b) => b[0] - a[0]);
   return (
-    <div class="level-chips">
-      {entries.map(([lv, n]) => (
-        <span class={`lv ${lv >= max ? 'max' : lv === 0 ? 'none' : ''}`} key={lv}>{lv === 0 ? 'Not built' : `L${lv}`}{n > 1 ? ` ×${n}` : ''}</span>
+    <>
+      {entries.map(([lv, n], i) => (
+        <span key={lv}>
+          {i ? ' · ' : ''}
+          <b class={lv >= max ? 'ok-text' : ''}>{lv === 0 ? 'Not built' : `L${lv}`}</b>{n > 1 ? ` ×${n}` : ''}
+        </span>
       ))}
-      <span class="muted small">/ {max}</span>
-      {mergedCount ? <span class="lv merged">{mergedCount} merged</span> : null}
-    </div>
+      {merged ? ` · ${merged} merged` : ''}
+    </>
   );
 }
 
@@ -141,15 +197,21 @@ export function WallsCard() {
   }
   const max = maxLevelAt(item, th);
   if (!total) return null;
+  const p = levelsTotal ? (levelsDone / levelsTotal) * 100 : 100;
   return (
-    <Card title={<><Icons.wall size={18} /> Walls</>} actions={<Btn small onClick={() => setOpen(true)}>Edit</Btn>}>
-      <div class="level-chips">
-        {bands.map((b) => <span class={`lv ${b.level >= max ? 'max' : b.level === 0 ? 'none' : ''}`} key={b.level}>{b.level === 0 ? 'Not placed' : `L${b.level}`} ×{b.count}</span>)}
+    <Section title="Walls" meta={`${fmtInt(total)} pieces · max level ${max}`} actions={<Btn small onClick={() => setOpen(true)}>Edit walls</Btn>}>
+      <div class="row" style={{ gap: '0.9rem', alignItems: 'center' }}>
+        <ItemArt item={item} size={44} />
+        <div class="grow" style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+          <div class="walls-band">
+            {bands.map((b) => <span key={b.level}><b class={b.level >= max ? 'ok-text' : ''}>{b.level === 0 ? 'Not placed' : `L${b.level}`}</b> ×{b.count}</span>)}
+          </div>
+          <Meter value={p} showPct label="Wall levels" />
+          <div class="small">Remaining <CostView cost={remaining} empty="nothing: walls maxed" /></div>
+        </div>
       </div>
-      <ProgressBar value={levelsTotal ? (levelsDone / levelsTotal) * 100 : 100} label="Wall levels" />
-      <div class="small">Remaining: <CostView cost={remaining} empty="Nothing — walls maxed" /></div>
       {open ? <WallSheet onClose={() => setOpen(false)} /> : null}
-    </Card>
+    </Section>
   );
 }
 
@@ -170,31 +232,41 @@ function WallSheet({ onClose }: { onClose: () => void }) {
   const levels = Array.from({ length: max }, (_, i) => max - i);
   const setLevel = (lv: number, n: number) => store.set((s) => setWalls(s, { ...s.village.walls, [String(lv)]: n }));
   return (
-    <Sheet title="Walls" onClose={onClose} wide>
-      <p class="small">Enter how many wall pieces you have at each level. Town Hall {th} allows <strong>{fmtInt(total)}</strong> pieces; you entered <strong>{fmtInt(placed)}</strong>.</p>
-      {placed > total ? <Notice kind="warn">That is more than Town Hall {th} allows. Check the counts.</Notice> : null}
-      {cap ? <Notice>Only {cap.maxInstances} walls can reach level {cap.level} (game rule); the rest stop at level {cap.level - 1}.</Notice> : null}
-      <div class="wall-grid">
-        {levels.map((lv) => (
-          <label class="wall-row" key={lv}>
-            <span>Level {lv}</span>
-            <NumberInput value={state.village.walls[String(lv)] ?? 0} onChange={(n) => setLevel(lv, n)} max={total} width="5em" label={`Walls at level ${lv}`} />
-          </label>
-        ))}
-      </div>
-      <h3>Queue wall upgrades</h3>
-      <div class="row gap wrap">
-        <label>From <NumberInput value={from} onChange={setFrom} max={max} width="3em" label="From level" /></label>
-        <label>To <NumberInput value={to} onChange={setTo} max={max} min={1} width="3em" label="To level" /></label>
-        <label>Pieces <NumberInput value={count} onChange={setCount} min={1} max={total} width="4em" label="Pieces" /></label>
-        <Btn small variant="primary" disabled={to <= from} onClick={() => {
-          store.set((s) => addToQueue(s, { itemId: WALL, instance: 0, fromLevel: from, toLevel: to, count }));
-          store.toast(`Queued ${count} walls ${from} → ${to}`);
-        }}>Add to queue</Btn>
-      </div>
-      {to > from ? <p class="small">Per piece: <CostView cost={step.remaining.cost} base={step.remaining.base} /> · total for {count}: <CostView cost={addInto({}, step.remaining.cost, count)} /></p> : null}
-      <p class="muted small">Wall upgrades are instant. From level 9, the game lets you pay with Gold or Elixir; the planner counts that as "Gold or Elixir".</p>
-    </Sheet>
+    <Drawer title="Walls" sub={<><span>Town Hall {th} allows <b>{fmtInt(total)}</b> pieces</span><span>You entered <b class={placed > total ? 'bad-text' : ''}>{fmtInt(placed)}</b></span></>}
+      art={<Art k={`item:${WALL}`} size={60} />} onClose={onClose} narrow>
+      {placed > total ? <Note kind="warn">That is more than Town Hall {th} allows. Check the counts.</Note> : null}
+      {cap ? <Note>Only {cap.maxInstances} walls can reach level {cap.level} (game rule); the rest stop at level {cap.level - 1}.</Note> : null}
+      <Section title="Pieces per level">
+        <div class="wall-grid">
+          {levels.map((lv) => (
+            <label class="wall-row" key={lv}>
+              <span><b>L{lv}</b></span>
+              <NumberInput value={state.village.walls[String(lv)] ?? 0} onChange={(n) => setLevel(lv, n)} max={total} width="5em" label={`Walls at level ${lv}`} />
+            </label>
+          ))}
+        </div>
+      </Section>
+      <Section title="Queue wall upgrades">
+        <div class="inset" style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
+          <div class="row wrap" style={{ gap: '0.75rem', alignItems: 'flex-end' }}>
+            <Field label="From level"><NumberInput value={from} onChange={setFrom} max={max} width="4em" label="From level" /></Field>
+            <Field label="To level"><NumberInput value={to} onChange={setTo} max={max} min={1} width="4em" label="To level" /></Field>
+            <Field label="Pieces"><NumberInput value={count} onChange={setCount} min={1} max={total} width="5em" label="Pieces" /></Field>
+            <Btn variant="primary" disabled={to <= from} onClick={() => {
+              store.set((s) => addToQueue(s, { itemId: WALL, instance: 0, fromLevel: from, toLevel: to, count }));
+              store.toast(`Queued ${count} walls ${from} → ${to}`);
+            }}>Add to queue</Btn>
+          </div>
+          {to > from ? (
+            <div class="small" style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
+              <span><span class="muted">Per piece</span> <CostView cost={step.remaining.cost} base={step.remaining.base} /></span>
+              <span><span class="muted">Total for {count}</span> <CostView cost={addInto({}, step.remaining.cost, count)} /></span>
+            </div>
+          ) : null}
+        </div>
+      </Section>
+      <p class="small muted">Wall upgrades are instant. From level 9, the game lets you pay with Gold or Elixir; the planner counts that as "Gold or Elixir".</p>
+    </Drawer>
   );
 }
 
@@ -205,12 +277,12 @@ export function SuperTroopsCard() {
   const state = useAppState();
   const list = store.index.data.superTroops;
   if (!list.length) return null;
+  const ready = list.filter((st) => (state.village.instances[st.baseItem]?.[0] ?? 0) >= st.minBaseLevel).length;
   return (
-    <Card title="Super Troops">
-      <p class="muted small">Super Troops have no upgrades of their own: they use the base troop's level. Boosting needs the base troop at the listed level.</p>
+    <Section title="Super Troops" meta={`${ready} of ${list.length} can be boosted`}>
       <div class="table-wrap">
-        <table class="compact">
-          <thead><tr><th>Super Troop</th><th>Needs</th><th>Boost</th><th /></tr></thead>
+        <table class="ledger tight">
+          <thead><tr><th>Super Troop</th><th>Needs</th><th>Boost</th><th class="num">Status</th></tr></thead>
           <tbody>
             {list.map((st) => {
               const base = store.index.get(st.baseItem);
@@ -218,20 +290,22 @@ export function SuperTroopsCard() {
               const ok = lv >= st.minBaseLevel;
               return (
                 <tr key={st.id}>
-                  <td>{st.name}</td>
-                  <td>{base?.name ?? st.baseItem} L{st.minBaseLevel}</td>
-                  <td><CostView cost={st.boostCost} /> · {st.boostHours / 24}d</td>
-                  <td>{ok ? <span class="ok-tag"><Icons.check size={13} /> Ready</span> : <span class="muted small">L{lv}</span>}</td>
+                  <td><span class="name-cell">{base ? <ItemArt item={base} size={28} /> : null}<span>{st.name}</span></span></td>
+                  <td class="dim">{base?.name ?? st.baseItem} L{st.minBaseLevel}</td>
+                  <td class="nowrap"><CostView cost={st.boostCost} /> <span class="muted">· {st.boostHours / 24}d</span></td>
+                  <td class="num">{ok ? <span class="status max"><Icons.check size={13} /> Ready</span> : <span class="status">At L{lv}</span>}</td>
                 </tr>
               );
             })}
           </tbody>
         </table>
       </div>
-    </Card>
+      <p class="sec-foot">Super Troops have no upgrades of their own: they use the base troop's level. Boosting needs the base troop at the listed level.</p>
+    </Section>
   );
 }
 
+/** Page-head summary of a set of items: maxed count, remaining cost and time. */
 export function CategorySummary({ items }: { items: Item[] }) {
   const store = useStore();
   const state = useAppState();
@@ -246,10 +320,10 @@ export function CategorySummary({ items }: { items: Item[] }) {
     done += st.maxed; all += st.active;
   }
   return (
-    <div class="summary-strip">
-      <span>{done}/{all} maxed ({fmtPct(all ? (done / all) * 100 : 100, 0)})</span>
+    <>
+      <span><b style={{ color: 'var(--text)' }}>{done}/{all}</b> maxed ({fmtPct(all ? (done / all) * 100 : 100, 0)})</span>
       <CostView cost={cost} empty="Nothing left" />
-      {time ? <span><Icons.clock size={13} /> {fmtDuration(time)}</span> : null}
-    </div>
+      {time ? <TimeView time={time} /> : null}
+    </>
   );
 }

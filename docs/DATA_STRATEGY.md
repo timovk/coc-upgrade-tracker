@@ -84,3 +84,21 @@ Either way, the pipeline downloads the files from Supercell's own CDN and checks
 ## 6. Known source discrepancies (recorded, not silently resolved)
 
 * **Guardian costs.** The wiki's TH19 patch-note summary says Smasher levels 2–5 now cost 15M/18M/21M/23M and other guardians cost 16.5M/20M/23M/25M. The game files say 13M/16M/19M/21.5M (Smasher) and 18M/22M/26M/28M (Longshot, Logger), and the wiki's level tables on the Smasher, Longshot and Logger pages agree with the game files. The tracker uses the game-file values.
+
+## 7. Artwork (decoration, never data)
+
+The interface shows the official game artwork (© Supercell, used under Supercell's Fan Content Policy) for buildings,
+traps, walls, troops, spells, sieges, squads, heroes, pets, guardians, equipment, every Town Hall level and the
+resources. `data-pipeline/fetch_art.py` downloads it from the Clash of Clans Wiki (Fandom) and picks one file per
+item by fixed rules, so the set looks consistent:
+
+* buildings, traps and walls: the highest-level render (`{Name}{maxLevel}.png`, falling back level by level);
+* troops, sieges, squads, pets and guardians: `Avatar_{Name}.png`; heroes: `Avatar_Hero_{Name}.png`;
+* spells: `Avatar_{Name}.png` or `{Name}_info.png`; equipment: `{Name}_Equipment.png` or `{Name}.png`;
+* a short list of reviewed overrides for buildings with several modes (for example the single-target Inferno Tower);
+* otherwise the image of the item's wiki page.
+
+Every image is trimmed, squared and saved as a small WebP in `public/art/`. `public/art/manifest.json` records each
+file's wiki file name, source URL, page and download date. Items with no suitable image are listed under `missing`
+and show an empty frame in the app. Images are never edited or used to derive numbers. `data-pipeline/tests/test_art.py`
+checks that the manifest and the files agree and that every Town Hall and nearly every item has art.

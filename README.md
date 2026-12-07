@@ -8,8 +8,9 @@ Laboratory and the Pet House, and estimates when you can afford and finish every
 cross-checked against the Clash of Clans Wiki, and nothing is ever filled in by guessing.
 See [docs/DATA_STRATEGY.md](docs/DATA_STRATEGY.md) and the generated [docs/DATA_REPORT.md](docs/DATA_REPORT.md).
 
-> Unofficial fan tool, not endorsed by Supercell. See Supercell's Fan Content Policy:
-> https://www.supercell.com/fan-content-policy
+> Unofficial fan-made planner. This content is not affiliated with, endorsed, sponsored, or specifically approved by
+> Supercell and Supercell is not responsible for it. For more information see Supercell's Fan Content Policy:
+> https://www.supercell.com/fan-content-policy. Game artwork © Supercell.
 
 ## Features
 
@@ -21,7 +22,7 @@ See [docs/DATA_STRATEGY.md](docs/DATA_STRATEGY.md) and the generated [docs/DATA_
 | Queue | Reorder, remove and mark done. Pause planning with a resume date. Builders work in parallel; the Laboratory and Pet House run separately; unavailable builders; running upgrades; a timeline; the earliest completion date, theoretical or limited by income. |
 | Analytics | Overall and per-category completion, a per-group table, progress to the next TH and what it unlocks, remaining resources, scenarios (no boosts, Gold Pass 20%, your configuration, custom), and a max-account projection. |
 | Planner | Daily income, days to afford everything, the bottleneck, the most expensive upgrades, and the best next upgrades (5 sort modes, filters, one-tap queue). |
-| Data & sources | DATA LAST UPDATED, game version, sources, cross-check status per item, everything that is not tracked and why, and the modelling assumptions. |
+| Data & sources | DATA LAST UPDATED, game version, sources, cross-check status per item, everything that is not tracked and why, the modelling assumptions, and the artwork credit. |
 | Persistence | Autosave to `localStorage`, JSON export and import, 3 rolling backups, no account. Works offline (PWA). |
 
 Base costs are never changed. Gold Pass, event and custom reductions are applied on top, and every screen shows the
@@ -38,8 +39,23 @@ npm run data:test    # data pipeline tests (Python unittest)
 npm run build        # type-check + production build into dist/
 ```
 
-The app is Preact + TypeScript + Vite. Its only runtime dependency is Preact (about 44 KB gzipped in total).
-Game data is loaded at runtime from `public/data/`, so a data update needs no code change.
+The app is Preact + TypeScript + Vite. Its runtime dependencies are Preact and three bundled open-licence fonts
+(Barlow, Barlow Semi Condensed, Lilita One). Game data is loaded at runtime from `public/data/`, so a data update
+needs no code change. The visual design system is described in [docs/DESIGN.md](docs/DESIGN.md).
+
+## Artwork
+
+Buildings, troops, heroes, equipment, Town Halls and resources are shown with the official game artwork
+(© Supercell, used under the Fan Content Policy), downloaded from the Clash of Clans Wiki by
+`data-pipeline/fetch_art.py` into `public/art/` as small WebP files. `public/art/manifest.json` records the source
+file, page and download date of every image. The art is decoration only; no number ever comes from it. Items without
+an image show an empty frame. To refresh it:
+
+```bash
+python3 data-pipeline/fetch_art.py          # or --only item|th|res
+```
+
+Bump `CACHE` in `public/sw.js` afterwards so installed copies fetch the new images.
 
 ## Updating the game data
 
@@ -72,4 +88,4 @@ On `main` it deploys `dist/` to GitHub Pages. To enable it once, set **Settings 
 * Realistic plans ignore storage capacity and spend resources in queue order.
 
 Docs: [architecture](docs/ARCHITECTURE.md) · [data strategy](docs/DATA_STRATEGY.md) · [schema](docs/SCHEMA.md) ·
-[wireframes](docs/WIREFRAMES.md) · [roadmap](docs/ROADMAP.md)
+[design system](docs/DESIGN.md) · [wireframes](docs/WIREFRAMES.md) · [roadmap](docs/ROADMAP.md)

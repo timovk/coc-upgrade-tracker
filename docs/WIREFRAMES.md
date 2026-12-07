@@ -1,8 +1,7 @@
 # UI wireframes
 
-Design language: dark slate background, Clash-style warm accents (gold `#F5C542`, elixir `#D04BE0`, dark elixir
-`#6B5BD6`, ores in their own colours), and rounded cards with chunky borders. The interface uses system fonts and no
-decorative animation. Touch targets are at least 44 px.
+These are the original layout wireframes. The current visual design (colours, type, components, the desktop rail
+and the village bar) is described in [DESIGN.md](DESIGN.md). Touch targets are at least 44 px.
 
 ## Navigation
 
@@ -16,8 +15,8 @@ The brief lists 8 destinations. Eight labelled tabs don't fit a 360 px phone at 
 More → Upgrade Queue · Analytics · Resource Planner · Settings · Data & Sources
 ```
 
-The icons are original SVGs; the emoji above are placeholders for the wireframe only. On desktop and Chromebook
-(≥ 900 px), a **left sidebar** lists all nine destinations.
+The tabs use the official game artwork; the emoji above are placeholders for the wireframe only. On desktop and
+Chromebook (≥ 960 px), a **left rail** lists every destination in Village, Planning and App groups.
 
 ## Dashboard (mobile)
 

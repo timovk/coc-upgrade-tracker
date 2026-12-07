@@ -15,6 +15,9 @@
     "data:test": "python3 -m unittest discover -s data-pipeline/tests"
   },
   "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
     "preact": "^10.25.0"
   },
   "devDependencies": {

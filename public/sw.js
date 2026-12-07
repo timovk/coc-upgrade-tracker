@@ -2,8 +2,10 @@
 // * Game data and the page are fetched network-first, so data updates show up as soon as you are online;
 //   the cached copy is used only when offline.
 // * Hashed build assets (assets/*) never change, so they are served cache-first.
-const CACHE = 'coc-tracker-v1';
-const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './data/game-data.json', './data/verification.json'];
+// * Game artwork (art/*.webp) is cache-first too: images are only fetched once, as screens show them.
+//   The art list (art/manifest.json) is network-first like the data. Bump CACHE when the art changes.
+const CACHE = 'coc-tracker-v2';
+const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './data/game-data.json', './data/verification.json', './art/manifest.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
@@ -44,6 +46,7 @@ async function cacheFirst(request) {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
-  if (url.pathname.includes('/assets/')) event.respondWith(cacheFirst(event.request));
+  const art = url.pathname.includes('/art/') && !url.pathname.endsWith('.json');
+  if (url.pathname.includes('/assets/') || art) event.respondWith(cacheFirst(event.request));
   else event.respondWith(networkFirst(event.request));
 });
